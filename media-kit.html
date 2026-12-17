@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f99d22">
+    <meta name="description" content="Media kit for Marcus Armed: NRA Certified Firearms Trainer, Class A USPSA shooter, and host of The Perfect Double podcast. Buffalo / Erie County, NY.">
+    <title>Media Kit | Marcus Armed</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --charcoal:   #292c33;
+            --charcoal-3: #1e2025;
+            --orange:     #f99d22;
+            --red-2:      #c23618;
+            --cream-2:    #f5f0e8;
+            --white:      #ffffff;
+            --text-dark:  #1a1a1a;
+            --text-muted: #6b6b6b;
+            --rule:       #e3dccd;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Barlow', sans-serif;
+            background: var(--cream-2);
+            color: var(--text-dark);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        p { margin: 0.6rem 0; }
+        img { display: block; max-width: 100%; height: auto; }
+        a { color: var(--red-2); }
+
+        /* ── TOP BAR ── */
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.6rem;
+            padding: 0.7rem 1.25rem;
+            background: var(--charcoal-3);
+            border-bottom: 2px solid var(--orange);
+        }
+        .topbar-back {
+            font-family: 'Oswald', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--white);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .topbar-back span { color: var(--orange); }
+        .topbar-actions { display: flex; gap: 0.5rem; }
+
+        /* ── BUTTONS ── */
+        .btn {
+            display: inline-block;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 0.55rem 0.9rem;
+            border-radius: 4px;
+            white-space: nowrap;
+            border: 1.5px solid var(--orange);
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .btn-solid { background: var(--orange); color: var(--charcoal); }
+        .btn-ghost { background: transparent; color: var(--orange); }
+        @media (max-width: 480px) {
+            .topbar { padding: 0.6rem 0.9rem; }
+            .topbar-back { font-size: 0.9rem; letter-spacing: 0.08em; }
+            .btn { font-size: 0.78rem; padding: 0.5rem 0.6rem; letter-spacing: 0.08em; }
+        }
+
+        /* ── HERO ── */
+        .hero {
+            background: var(--charcoal);
+            padding: 2rem 1.25rem 2.5rem;
+            text-align: center;
+            color: var(--white);
+        }
+        .hero-banner { width: 100%; max-width: 620px; margin: 0 auto 1.5rem; }
+        .hero h1 {
+            font-family: 'Oswald', sans-serif;
+            font-weight: 700;
+            font-size: clamp(2rem, 6vw, 3rem);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            line-height: 1.05;
+        }
+        .hero h1 span { color: var(--orange); }
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        .hero-tags span {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 600;
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 0.3rem 0.7rem;
+            border-radius: 3px;
+            border: 1px solid rgba(249, 157, 34, 0.4);
+            color: var(--orange);
+        }
+        .hero-updated { margin-top: 1rem; font-size: 0.85rem; color: rgba(255, 255, 255, 0.6); }
+
+        /* ── SECTIONS ── */
+        .block { padding: 2.25rem 1.25rem; }
+        .block.dark { background: var(--charcoal); color: var(--white); }
+        .block.dark a { color: var(--orange); }
+        .block.dark .btn-solid { color: var(--charcoal); }
+        .block-inner { max-width: 880px; margin: 0 auto; }
+        .center { text-align: center; }
+
+        .eyebrow {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--red-2);
+        }
+        .block.dark .eyebrow { color: var(--orange); }
+
+        .title {
+            font-family: 'Oswald', sans-serif;
+            font-weight: 600;
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            line-height: 1.1;
+            margin: 0.35rem 0 1rem;
+        }
+        .title span { color: var(--red-2); }
+        .block.dark .title span { color: var(--orange); }
+
+        /* ── STATS ── */
+        .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+        @media (min-width: 700px) { .stat-grid { grid-template-columns: repeat(4, 1fr); } }
+        .stat {
+            background: var(--white);
+            border-top: 3px solid var(--orange);
+            padding: 1rem 0.75rem;
+            text-align: center;
+        }
+        .stat-num {
+            font-family: 'Oswald', sans-serif;
+            font-weight: 700;
+            font-size: 2rem;
+            line-height: 1;
+            color: var(--charcoal);
+        }
+        .stat-lbl {
+            margin-top: 0.45rem;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+
+        /* ── TABLES ── */
+        .table-wrap { overflow-x: auto; background: var(--white); border-radius: 4px; }
+        .kit-table { width: 100%; border-collapse: collapse; }
+        .kit-table th {
+            background: var(--charcoal);
+            color: var(--white);
+            text-align: left;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 600;
+            font-size: 0.8rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 0.7rem 0.85rem;
+        }
+        .kit-table td {
+            color: var(--text-dark);
+            padding: 0.7rem 0.85rem;
+            border-bottom: 1px solid var(--rule);
+            font-size: 0.95rem;
+        }
+        .kit-table tr:last-child td { border-bottom: none; }
+        @media (max-width: 480px) {
+            .kit-table th { font-size: 0.72rem; padding: 0.55rem 0.5rem; }
+            .kit-table td { font-size: 0.85rem; padding: 0.55rem 0.5rem; }
+        }
+
+        /* ── CARDS ── */
+        .card {
+            background: var(--white);
+            border-left: 4px solid var(--orange);
+            padding: 1.25rem;
+            border-radius: 0 4px 4px 0;
+        }
+        .card-dark {
+            background: var(--charcoal-3);
+            border-left: 4px solid var(--orange);
+            padding: 1.25rem;
+            border-radius: 0 4px 4px 0;
+        }
+        .card-dark .kv-label { color: rgba(255, 255, 255, 0.6); }
+
+        .kv { display: grid; grid-template-columns: 1fr; gap: 0.9rem; }
+        @media (min-width: 600px) { .kv { grid-template-columns: 1fr 1fr; } }
+        .kv-label {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+        .kv-val { font-size: 1rem; }
+
+        /* ── ABOUT ── */
+        .bio { display: grid; gap: 1.25rem; align-items: center; }
+        @media (min-width: 700px) { .bio { grid-template-columns: 240px 1fr; } }
+        .bio-logo { width: 100%; max-width: 240px; margin: 0 auto; border-radius: 6px; }
+
+        /* ── PARTNERS ── */
+        .partners { list-style: none; }
+        .partners li {
+            padding: 0.55rem 0;
+            border-bottom: 1px solid var(--rule);
+        }
+        .partners li:last-child { border-bottom: none; }
+
+        .note { font-size: 0.85rem; color: var(--text-muted); margin-top: 0.75rem; }
+        .card-dark .note { color: rgba(255, 255, 255, 0.6); }
+        .reach { margin-top: 1rem; }
+
+        /* ── PLACEHOLDERS (search this file for "TBD") ── */
+        .tbd {
+            background: rgba(249, 157, 34, 0.3);
+            color: var(--text-dark);
+            padding: 0 0.3em;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+
+        /* ── BUTTON ROW ── */
+        .cta { margin-top: 1.25rem; }
+
+        /* ── FOOTER ── */
+        footer {
+            background: var(--charcoal-3);
+            color: rgba(255, 255, 255, 0.7);
+            text-align: center;
+            padding: 1.5rem 1.25rem;
+            font-size: 0.85rem;
+            border-top: 2px solid var(--orange);
+        }
+        footer a { color: var(--orange); }
+
+        /* ── PRINT / SAVE AS PDF ── */
+        @media print {
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .topbar { display: none; }
+            .block, .hero { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+        <a href="index.html" class="topbar-back">Marcus <span>Armed</span></a>
+        <div class="topbar-actions">
+            <button type="button" class="btn btn-ghost" onclick="window.print()">Save as PDF</button>
+            <a href="mailto:marcusarms@marcusarmed.com?subject=Brand%20inquiry" class="btn btn-solid">Email</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <header class="hero">
+        <img class="hero-banner" src="banner.png" alt="Marcus Armed, Professional Firearms Training">
+        <h1>Media <span>Kit</span></h1>
+        <div class="hero-tags">
+            <span>NRA Certified Firearms Trainer</span>
+            <span>Class A USPSA Shooter</span>
+            <span>Western New York</span>
+        </div>
+        <p class="hero-updated">Updated December 2026</p>
+    </header>
+
+    <main>
+
+        <!-- AT A GLANCE -->
+        <section class="block">
+            <div class="block-inner">
+                <p class="eyebrow">At a glance</p>
+                <h2 class="title">Audience <span>snapshot</span></h2>
+                <div class="stat-grid">
+                    <div class="stat"><div class="stat-num">4,480</div><div class="stat-lbl">Instagram followers</div></div>
+                    <div class="stat"><div class="stat-num">2,779</div><div class="stat-lbl">YouTube subscribers</div></div>
+                    <div class="stat"><div class="stat-num">16,954</div><div class="stat-lbl">Facebook followers</div></div>
+                    <div class="stat"><div class="stat-num">~270</div><div class="stat-lbl">Podcast listens per episode</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="block">
+            <div class="block-inner bio">
+                <img class="bio-logo" src="logo.png" alt="Marcus Armed logo">
+                <div>
+                    <p class="eyebrow">About</p>
+                    <h2 class="title">Marcus <span>Armed</span></h2>
+                    <p>Marcus runs Marcus Armed, a firearms training business in Buffalo and Erie County, NY, including the NYS 16-hour pistol permit course. He is an NRA Certified Firearms Trainer and a Class A USPSA competitive shooter. He co-hosts The Perfect Double podcast. His content covers competitive shooting, gear, and range humor across YouTube, Instagram, Facebook and Threads.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLATFORMS -->
+        <section class="block">
+            <div class="block-inner">
+                <p class="eyebrow">Where to find me</p>
+                <h2 class="title">Platforms <span>and reach</span></h2>
+                <div class="table-wrap">
+                    <table class="kit-table">
+                        <thead>
+                            <tr><th>Platform</th><th>Handle</th><th>Audience</th><th>Views</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Instagram</td><td><a href="https://www.instagram.com/marcusarmed" target="_blank" rel="noopener noreferrer">@marcusarmed</a></td><td>4,480</td><td>4.0M</td></tr>
+                            <tr><td>Instagram</td><td><a href="https://www.instagram.com/2a_ny_" target="_blank" rel="noopener noreferrer">@2a_ny_</a> <small>(co-author)</small></td><td>9,130</td><td>6.5M</td></tr>
+                            <tr><td>YouTube</td><td><a href="https://www.youtube.com/@marcusarmed" target="_blank" rel="noopener noreferrer">@marcusarmed</a></td><td>2,779</td><td><span class="tbd">TBD</span></td></tr>
+                            <tr><td>Facebook</td><td><a href="https://www.facebook.com/share/14sqoVaf8hQ/" target="_blank" rel="noopener noreferrer">Facebook</a></td><td>16,954</td><td>1.4M</td></tr>
+                            <tr><td>Threads</td><td><a href="https://www.threads.com/@marcusarmed" target="_blank" rel="noopener noreferrer">@marcusarmed</a></td><td>172</td><td><span class="tbd">TBD</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="note">Views: Instagram, Facebook and @2a_ny_, last 90 days.</p>
+                <div class="card reach">
+                    <div class="kv">
+                        <div><div class="kv-label">Views, last 30 days</div><div class="kv-val">1.4M, 96% from non-followers</div></div>
+                        <div><div class="kv-label">Views, last 90 days</div><div class="kv-val">4.0M, 3.9M from Reels</div></div>
+                        <div><div class="kv-label">Viewers, last 90 days</div><div class="kv-val">2.5M</div></div>
+                        <div><div class="kv-label">Median views, top 40 reels (last 30 days)</div><div class="kv-val">2.5K</div></div>
+                        <div><div class="kv-label">Top reels (lifetime)</div><div class="kv-val">2.9M and 1.2M views</div></div>
+                        <div><div class="kv-label">Shares and saves (last 90 days)</div><div class="kv-val">19.2K and 5.7K</div></div>
+                        <div><div class="kv-label">Net followers</div><div class="kv-val">+207 (30 days), +985 (90 days)</div></div>
+                        <div><div class="kv-label">Profile visits (last 90 days)</div><div class="kv-val">8.9K</div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PODCAST -->
+        <section class="block dark">
+            <div class="block-inner">
+                <p class="eyebrow">Podcast</p>
+                <h2 class="title">The Perfect <span>Double</span></h2>
+                <div class="card-dark">
+                    <div class="kv">
+                        <div><div class="kv-label">Listen</div><div class="kv-val"><a href="https://open.spotify.com/show/2IBm0AjYpt9NbBjao68r7N" target="_blank" rel="noopener noreferrer">Spotify</a></div></div>
+                        <div><div class="kv-label">Episodes</div><div class="kv-val">30</div></div>
+                        <div><div class="kv-label">Avg. listens per episode</div><div class="kv-val">~270 (last 90 days)</div></div>
+                        <div><div class="kv-label">Plays and downloads, last 90 days</div><div class="kv-val">2,721</div></div>
+                        <div><div class="kv-label">Audience, last 90 days</div><div class="kv-val">344 listeners</div></div>
+                        <div><div class="kv-label">Avg. completion rate</div><div class="kv-val">46.6% in the first 7 days (last 10 episodes)</div></div>
+                        <div><div class="kv-label">Week-over-week retention</div><div class="kv-val">37.9% (30 days)</div></div>
+                        <div><div class="kv-label">Spotify impressions, last 30 days</div><div class="kv-val">8,755, with 11.1% leading to a play</div></div>
+                        <div><div class="kv-label">Listeners by country</div><div class="kv-val">United States 86.7% · Australia 4.6% · Canada 1.5%</div></div>
+                        <div><div class="kv-label">Listeners by age</div><div class="kv-val">62% are 28–44</div></div>
+                        <div><div class="kv-label">Listeners by gender</div><div class="kv-val">Male 91.1% · Female 4.8%</div></div>
+                        <div><div class="kv-label">Instagram</div><div class="kv-val">@the_perfect_double_</div></div>
+                        <div><div class="kv-label">Featured guest</div><div class="kv-val">Billy Barton (Episode 30)</div></div>
+                    </div>
+                    <p class="note">Source: Spotify for Podcasters, pulled Dec 16, 2026. Per-episode figure: 90-day plays ÷ the 10 most recent episodes (Episodes 21 to 30).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AUDIENCE -->
+        <section class="block">
+            <div class="block-inner">
+                <p class="eyebrow">Audience</p>
+                <h2 class="title">Who <span>follows along</span></h2>
+                <div class="card">
+                    <div class="kv">
+                        <div><div class="kv-label">Age range</div><div class="kv-val">Mostly 25–54 (84%)</div></div>
+                        <div><div class="kv-label">Gender split</div><div class="kv-val">Men 93.7% · Women 6.3%</div></div>
+                        <div><div class="kv-label">Top locations</div><div class="kv-val">United States 80.3% · Brazil 2.7% · Canada 1.0%</div></div>
+                        <div><div class="kv-label">Top cities</div><div class="kv-val">Buffalo NY · New York NY · Philadelphia PA · Los Angeles CA · Jacksonville FL</div></div>
+                        <div><div class="kv-label">Top languages</div><div class="kv-val">English 86.8% · Spanish 4.5% · Portuguese 3.0%</div></div>
+                        <div><div class="kv-label">Most active</div><div class="kv-val">Weekday afternoons and evenings, peak Tuesday 3–6pm ET</div></div>
+                    </div>
+                    <p class="note">Source: Instagram Insights, pulled Dec 16, 2026.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PACKAGES & RATES -->
+        <section class="block dark">
+            <div class="block-inner">
+                <p class="eyebrow">Work with me</p>
+                <h2 class="title">Packages <span>and rates</span></h2>
+                <div class="table-wrap">
+                    <table class="kit-table">
+                        <thead>
+                            <tr><th>Format</th><th>What's included</th><th>Rate</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Instagram post or Reel</td><td>1 feed post or Reel with caption</td><td>$200</td></tr>
+                            <tr><td>Instagram Stories</td><td>Set of 3 story frames</td><td>$150</td></tr>
+                            <tr><td>YouTube integration</td><td>60 to 90 second segment inside a video</td><td>$500</td></tr>
+                            <tr><td>Podcast host read</td><td>60-second ad read inside an episode</td><td>$40</td></tr>
+                            <tr><td>Full campaign</td><td>YouTube, podcast and social in one package</td><td>$890</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAST PARTNERS -->
+        <section class="block">
+            <div class="block-inner">
+                <p class="eyebrow">Past partners</p>
+                <h2 class="title">Brands I've <span>worked with</span></h2>
+                <div class="card">
+                    <ul class="partners">
+                        <li><strong>JCM1 Tactical</strong> · Two co-authored Reels, 18.3K and 8.6K views (2026)</li>
+                        <li><strong>Western Grit</strong> · Four co-authored Reels, 2.1K to 7.1K views each (2026)</li>
+                    </ul>                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="block dark">
+            <div class="block-inner center">
+                <p class="eyebrow">Brand inquiries</p>
+                <h2 class="title">Let's <span>talk</span></h2>
+                <p>Email for sponsorships, reviews and partnerships.</p>
+                <p><a href="mailto:marcusarms@marcusarmed.com">marcusarms@marcusarmed.com</a></p>
+                <div class="cta">
+                    <a class="btn btn-solid" href="mailto:marcusarms@marcusarmed.com?subject=Brand%20inquiry%20-%20Marcus%20Armed">Send a brand inquiry</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Marcus Armed &nbsp;|&nbsp; Buffalo / Erie County, NY &nbsp;|&nbsp; <a href="index.html">marcusarmed.com</a></p>
+    </footer>
+
+</body>
+</html>
