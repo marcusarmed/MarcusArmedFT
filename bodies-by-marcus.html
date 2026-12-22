@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f99d22">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="description" content="Bodies By Marcus: a free 90-day home workout plan from Marcus Armed. Enter your height, weight and mobility level, add every workout to your calendar, and follow the daily nutrition guide.">
+    <meta property="og:title" content="Bodies By Marcus: 90-Day Body Transformation">
+    <meta property="og:description" content="A home workout plan fitted to your height, weight and mobility level, with calendar download and daily nutrition guide.">
+    <meta property="og:image" content="https://marcusarmed.com/logo.png">
+    <link rel="canonical" href="https://marcusarmed.com/bodies-by-marcus.html">
+    <title>Bodies By Marcus: 90-Day Body Transformation | Marcus Armed</title>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-F1D9JZN9C5"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-F1D9JZN9C5');
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --charcoal:   #292c33;
+            --charcoal-2: #32363f;
+            --charcoal-3: #1e2025;
+            --orange:     #f99d22;
+            --red:        #e24220;
+            --red-2:      #c23618;
+            --cream-2:    #f5f0e8;
+            --white:      #ffffff;
+            --text-dark:  #1a1a1a;
+            --text-muted: #5f5f5f;
+            --rule:       #e3dccd;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Barlow', sans-serif;
+            background: var(--cream-2);
+            color: var(--text-dark);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+        p { margin: 0.6rem 0; }
+        a { color: var(--red-2); }
+        [id] { scroll-margin-top: 4.5rem; }
+        [hidden] { display: none !important; }
+        :focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+        /* TOP BAR */
+        .topbar {
+            position: sticky; top: 0; z-index: 10;
+            display: flex; align-items: center; justify-content: space-between; gap: 0.6rem;
+            padding: 0.6rem 1.25rem;
+            background: var(--charcoal-3);
+            border-bottom: 2px solid var(--orange);
+        }
+        .topbar-back {
+            font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 1rem;
+            letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--white); text-decoration: none; white-space: nowrap;
+        }
+        .topbar-back span { color: var(--orange); }
+        .topbar nav { display: flex; gap: 1rem; }
+        .topbar nav a {
+            font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 0.95rem;
+            letter-spacing: 0.06em; text-transform: uppercase;
+            color: rgba(255,255,255,0.85); text-decoration: none; padding: 0.4rem 0;
+        }
+
+        @media (max-width: 480px) {
+            .topbar { padding: 0.6rem 0.9rem; }
+            .topbar-back { font-size: 0.9rem; letter-spacing: 0.04em; }
+            .topbar nav { gap: 0.8rem; }
+            .topbar nav a { font-size: 0.85rem; letter-spacing: 0.02em; }
+        }
+        @media (max-width: 360px) { .topbar nav a:last-child { display: none; } }
+
+        /* HERO */
+        .hero { background: var(--charcoal); color: var(--white); padding: 2.25rem 1.25rem; }
+        .hero h1 {
+            font-family: 'Oswald', sans-serif; font-weight: 700;
+            font-size: clamp(1.6rem, 8.8vw, 4rem); line-height: 1.02;
+            text-transform: uppercase; letter-spacing: 0.02em;
+        }
+        .hero h1 span { color: var(--orange); }
+        .hero p { font-size: 1.1rem; color: rgba(255,255,255,0.8); max-width: 34rem; margin-top: 0.9rem; }
+
+        .hero .sub { font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--white); margin-top: 0.5rem; }
+
+        /* BLOCKS */
+        .block { padding: 2.25rem 1.25rem; }
+        .block.dark { background: var(--charcoal); color: var(--white); }
+        .inner { max-width: 880px; margin: 0 auto; }
+        h2 {
+            font-family: 'Oswald', sans-serif; font-weight: 600;
+            font-size: clamp(1.6rem, 5vw, 2.1rem);
+            text-transform: uppercase; letter-spacing: 0.03em; line-height: 1.1;
+            margin-bottom: 0.75rem;
+        }
+        h3 {
+            font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 1.15rem;
+            text-transform: uppercase; letter-spacing: 0.03em; line-height: 1.2;
+            margin: 1.75rem 0 0.6rem;
+        }
+        .note { font-size: 0.92rem; color: var(--text-muted); }
+        .dark .note { color: rgba(255,255,255,0.7); }
+
+        /* FORM */
+        .grid { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+        .field label, legend {
+            display: block; font-weight: 600; font-size: 0.95rem; margin-bottom: 0.35rem;
+        }
+        input[type=number], input[type=date], input[type=time], select {
+            width: 100%; min-width: 0; height: 48px; padding: 0 0.75rem;
+            font: 500 1rem 'Barlow', sans-serif; color: var(--text-dark);
+            background: var(--white); border: 1.5px solid #b9b2a4; border-radius: 4px;
+            -webkit-appearance: none; appearance: none;
+        }
+        select {
+            padding-right: 2rem;
+            background: var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23292c33' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 0.75rem center;
+        }
+        .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+        fieldset { border: 0; margin-top: 1.25rem; min-width: 0; }
+        .levels { display: grid; gap: 0.6rem; }
+        @media (min-width: 700px) { .levels { grid-template-columns: repeat(3, 1fr); } }
+        .level {
+            display: flex; gap: 0.7rem; align-items: flex-start; cursor: pointer;
+            background: var(--white); color: var(--text-dark);
+            border: 2px solid transparent; border-radius: 4px; padding: 0.85rem;
+        }
+        .level:has(input:checked) { border-color: var(--orange); }
+        .level input, .check input { width: 20px; height: 20px; margin-top: 2px; flex-shrink: 0; accent-color: var(--red-2); }
+        .level strong { display: block; }
+        .level span span { font-size: 0.92rem; color: var(--text-muted); }
+        .check { display: flex; gap: 0.7rem; align-items: flex-start; margin-top: 1.25rem; cursor: pointer; }
+        details.more { margin-top: 1.25rem; }
+        details.more summary { cursor: pointer; font-weight: 600; padding: 0.4rem 0; }
+        details.more .grid { margin-top: 0.6rem; }
+        .error { background: var(--white); color: #a32710; font-weight: 600; padding: 0.7rem 0.9rem; border-radius: 4px; margin-top: 1rem; }
+
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center;
+            min-height: 48px; padding: 0.6rem 1.25rem;
+            font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 1rem;
+            letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; text-align: center;
+            background: var(--orange); color: var(--charcoal);
+            border: 2px solid var(--orange); border-radius: 4px; cursor: pointer;
+        }
+        .btn.line { background: transparent; color: var(--charcoal); border-color: var(--charcoal); }
+        .btn-wide { width: 100%; margin-top: 1.5rem; }
+        .btns { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
+        .linkbtn { background: none; border: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; padding: 0.5rem 0; }
+
+        /* CALENDAR BOX */
+        .panel { background: var(--white); border-radius: 4px; padding: 1.25rem; margin-top: 1.25rem; }
+        .panel h3 { margin-top: 0; }
+        .panel ol, .panel ul, .plain { padding-left: 1.25rem; }
+        .panel li, .plain li { margin: 0.35rem 0; }
+        .glinks { display: grid; gap: 0.5rem; margin-top: 0.75rem; }
+        @media (min-width: 600px) { .glinks { grid-template-columns: 1fr 1fr; } }
+        .glinks a { display: block; padding: 0.7rem 0.9rem; border: 1.5px solid var(--rule); border-radius: 4px; font-weight: 600; }
+
+        /* WEEK VIEW */
+        .weekbar { display: grid; grid-template-columns: 48px 1fr 48px; gap: 0.5rem; margin-top: 1.5rem; }
+        .weekbar button {
+            height: 48px; font-size: 1.3rem; background: var(--charcoal); color: var(--white);
+            border: 0; border-radius: 4px; cursor: pointer;
+        }
+        .weekbar button:disabled { opacity: 0.3; cursor: default; }
+        .phase { margin: 0.9rem 0; }
+        .progress { height: 8px; background: var(--rule); border-radius: 4px; overflow: hidden; margin: 0.4rem 0 1rem; }
+        .progress div { height: 100%; width: 0; background: var(--red-2); }
+
+        .day { background: var(--white); border-radius: 4px; margin-bottom: 0.6rem; }
+        .day > summary {
+            display: flex; align-items: center; gap: 0.8rem; cursor: pointer; list-style: none;
+            padding: 0.8rem 1rem; min-height: 60px;
+        }
+        .day > summary::-webkit-details-marker { display: none; }
+        .day > summary::after { content: '+'; margin-left: auto; font-size: 1.5rem; line-height: 1; color: var(--red-2); }
+        .day[open] > summary::after { content: '–'; }
+        .num {
+            font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 1.3rem; line-height: 1;
+            min-width: 2.2rem; text-align: center; color: var(--red-2);
+        }
+        .day.done .num { color: #2e7d32; }
+        .day-t { font-weight: 600; line-height: 1.25; }
+        .day-t small { display: block; font-weight: 500; font-size: 0.88rem; color: var(--text-muted); }
+        .day-b { padding: 0 1rem 1rem; }
+        .ex { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; padding: 0.7rem 0; border-top: 1px solid var(--rule); }
+        .ex b { font-weight: 600; }
+        .ex .sets { font-family: 'Oswald', sans-serif; font-weight: 600; white-space: nowrap; }
+        .ex .cue { grid-column: 1 / -1; font-size: 0.93rem; color: var(--text-muted); }
+        .ex .load { color: var(--red-2); font-weight: 600; }
+        .meals { border-top: 1px solid var(--rule); padding-top: 0.7rem; font-size: 0.95rem; }
+        .meals p { margin: 0.25rem 0; }
+        .donebox { display: flex; gap: 0.6rem; align-items: center; font-weight: 600; margin-top: 0.75rem; padding: 0.5rem 0; cursor: pointer; }
+        .donebox input { width: 22px; height: 22px; accent-color: #2e7d32; }
+
+        /* NUTRITION */
+        .targets { display: grid; gap: 0.75rem; grid-template-columns: 1fr 1fr; margin: 1rem 0; }
+        .target { background: var(--white); border-radius: 4px; padding: 1rem; min-width: 0; }
+        .target b { display: block; font-family: 'Oswald', sans-serif; font-size: 1.35rem; line-height: 1.15; }
+        .target span { font-size: 0.92rem; color: var(--text-muted); }
+        .warn { background: #fdece7; border-radius: 4px; padding: 1rem 1.1rem; margin: 1rem 0; }
+        .plate { display: grid; gap: 0.6rem; }
+        @media (min-width: 600px) { .plate { grid-template-columns: 1fr 1fr; } }
+        .plate div { background: var(--white); border-radius: 4px; padding: 0.9rem 1rem; }
+
+        footer {
+            background: var(--charcoal-3); color: rgba(255,255,255,0.7);
+            text-align: center; padding: 1.5rem 1.25rem; font-size: 0.9rem;
+            border-top: 2px solid var(--orange);
+        }
+        footer a { color: var(--orange); }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+</head>
+<body>
+
+    <div class="topbar">
+        <a href="index.html" class="topbar-back">← Marcus <span>Armed</span></a>
+        <nav aria-label="Page sections">
+            <a href="#plan">Plan</a>
+            <a href="#nutrition">Food</a>
+            <a href="#safety">Safety</a>
+        </nav>
+    </div>
+
+    <header class="hero">
+        <div class="inner">
+            <h1>Bodies By <span>Marcus</span></h1>
+            <p class="sub">90-Day Body Transformation</p>
+            <p>Four strength days a week at home, 40 to 50 minutes each. Enter your details, put all 90 days on your calendar, and eat from the daily guide.</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- BUILDER -->
+        <section class="block dark" id="build" style="padding-top:0">
+            <div class="inner">
+                <h2>Build your plan</h2>
+                <form id="form" novalidate>
+                    <div class="grid">
+                        <div class="field">
+                            <label for="ft">Height</label>
+                            <div class="two">
+                                <input id="ft" type="number" inputmode="numeric" min="4" max="7" placeholder="ft" aria-label="Height, feet">
+                                <input id="inch" type="number" inputmode="numeric" min="0" max="11" placeholder="in" aria-label="Height, inches">
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="lb">Weight (lb)</label>
+                            <input id="lb" type="number" inputmode="decimal" min="80" max="600" placeholder="pounds">
+                        </div>
+                        <div class="field">
+                            <label for="start">Day 1</label>
+                            <input id="start" type="date">
+                        </div>
+                        <div class="field">
+                            <label for="time">Workout time</label>
+                            <input id="time" type="time" value="07:00">
+                        </div>
+                    </div>
+                    <p class="note">Starting on a Monday keeps Saturdays light for matches and Sundays off.</p>
+
+                    <fieldset>
+                        <legend>Mobility level</legend>
+                        <div class="levels">
+                            <label class="level"><input type="radio" name="level" value="0"><span><strong>Limited</strong><span>Getting down to the floor and back up is hard. Everything is seated, standing or supported.</span></span></label>
+                            <label class="level"><input type="radio" name="level" value="1" checked><span><strong>Moderate</strong><span>I can get on the floor, but I'm stiff or out of practice.</span></span></label>
+                            <label class="level"><input type="radio" name="level" value="2"><span><strong>Full</strong><span>I can squat, lunge and do push-ups without pain.</span></span></label>
+                        </div>
+                    </fieldset>
+
+                    <label class="check"><input type="checkbox" id="med"><span>I have a medical condition, an injury, new numbness or weakness, a history of an eating disorder, or I'm pregnant.</span></label>
+
+                    <details class="more">
+                        <summary>Add a calorie estimate (optional)</summary>
+                        <div class="grid">
+                            <div class="field">
+                                <label for="age">Age</label>
+                                <input id="age" type="number" inputmode="numeric" min="18" max="100">
+                            </div>
+                            <div class="field">
+                                <label for="sex">Sex (used by the formula)</label>
+                                <select id="sex"><option value="">Select</option><option value="m">Male</option><option value="f">Female</option></select>
+                            </div>
+                        </div>
+                    </details>
+
+                    <div class="error" id="err" role="alert" hidden></div>
+                    <button class="btn btn-wide" type="submit">Build my 90 days</button>
+                    <p class="note">Your answers stay on this device. Nothing is sent to Marcus Armed.</p>
+                </form>
+            </div>
+        </section>
+
+        <!-- PLAN -->
+        <section class="block" id="plan">
+            <div class="inner">
+                <h2>Your workouts</h2>
+                <p id="planSummary"></p>
+                <div class="warn" id="medPlan" hidden><strong>Get cleared first.</strong> Show this plan to your doctor before Day 1. If you have new numbness or weakness, hold off on lifting until it has been checked.</div>
+
+                <div class="panel" id="calPanel">
+                    <h3>Add it to your calendar</h3>
+                    <div id="calNo"><p>Build your plan above first, so the calendar has your start date, your time and your version of each exercise.</p></div>
+                    <div id="calYes" hidden>
+                        <p>One file adds all 90 days, each with its exercises and a reminder 30 minutes before.</p>
+                        <button class="btn" id="ics" type="button">Download calendar file</button>
+                        <p class="note"><strong>iPhone, Mac or Outlook:</strong> open the file and choose Add All or Import. If this page opened inside Instagram or Facebook, open it in Safari or Chrome first.</p>
+                        <p class="note"><strong>Google Calendar on a computer:</strong> Settings, then Import &amp; export, then pick the file.</p>
+                        <details class="more">
+                            <summary>Google Calendar on a phone</summary>
+                            <p>Tap each one and save. Each repeats weekly to the end of the plan.</p>
+                            <div class="glinks" id="glinks"></div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="weekbar">
+                    <button type="button" id="prev" aria-label="Previous week">‹</button>
+                    <select id="week" aria-label="Choose a week"></select>
+                    <button type="button" id="next" aria-label="Next week">›</button>
+                </div>
+                <p class="phase" id="phase"></p>
+                <div id="progWrap" hidden>
+                    <span class="note" id="progText"></span>
+                    <div class="progress"><div id="progBar"></div></div>
+                </div>
+                <div id="days"></div>
+
+                <h3>How to lift</h3>
+                <ul class="plain">
+                    <li>Lower each weight for 2 to 3 seconds. Breathe out as you push or pull.</li>
+                    <li>Stop most sets with about two good reps left.</li>
+                    <li>Rest 90 to 120 seconds between big lifts, 60 to 90 between small ones.</li>
+                    <li>When you hit the top number on every set with good form, go up by the smallest weight step you have.</li>
+                    <li>Missed a day? Pick up at the next workout. Don't double up.</li>
+                </ul>
+
+                <h3>What you need</h3>
+                <p>A pair of dumbbells, a sturdy chair or counter, and a mat. A pull-up bar, push-up handles, an ab wheel and a slant board are useful extras, and each exercise lists what to do without them.</p>
+                <div class="warn"><strong>Own BowFlex 552 or 1090 adjustable dumbbells?</strong> Both models were recalled in June 2025 because plates can come loose during use. BowFlex says to stop using them and file a claim. <a href="https://www.bowflex.com/dumbbell-recalls.html" target="_blank" rel="noopener">See the recall page</a>.</div>
+            </div>
+        </section>
+
+        <!-- NUTRITION -->
+        <section class="block" id="nutrition" style="padding-top:0.5rem">
+            <div class="inner">
+                <h2>Daily nutrition guide</h2>
+                <div id="targets"></div>
+                <div class="btns"><a class="btn line" href="90-day-nutrition-guide.pdf" target="_blank" rel="noopener">Open printable guide (PDF)</a></div>
+
+                <h3>Build every plate</h3>
+                <div class="plate" id="plate"></div>
+
+                <h3>Every day</h3>
+                <ul class="plain" id="habits"></ul>
+
+                <h3>7-day menu</h3>
+                <p>Repeat it through all 90 days and swap freely. Change portion sizes to suit your appetite and targets.</p>
+                <div id="menu"></div>
+
+                <h3>Easy swaps</h3>
+                <ul class="plain" id="swaps"></ul>
+            </div>
+        </section>
+
+        <!-- SAFETY -->
+        <section class="block dark" id="safety">
+            <div class="inner">
+                <h2>Before you start</h2>
+                <p>This is general fitness and nutrition information for adults 18 and over. It isn't medical advice and doesn't replace your doctor or dietitian.</p>
+                <p><strong>Stop and call 911</strong> for chest pain or pressure, fainting, severe shortness of breath, or sudden weakness or numbness on one side.</p>
+                <p><strong>Stop and see a doctor</strong> for sharp joint pain, or numbness, tingling or weakness that is new or getting worse.</p>
+                <p><strong>Kidney disease or one kidney:</strong> don't raise your protein or take creatine without talking to your kidney doctor. Your protein, sodium, potassium and fluid limits need to come from them.</p>
+                <p><strong>Diabetes or blood pressure medicine:</strong> exercise and weight loss can change how much you need. Ask before you start.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Marcus Armed | <a href="index.html">Home</a> | <a href="mailto:marcusarms@marcusarmed.com">marcusarms@marcusarmed.com</a></p>
+        <button class="linkbtn" id="clear" type="button">Erase my plan from this device</button>
+    </footer>
+
+<script>
+/* ============================================================
+   EXERCISES. Each has three versions: [limited, moderate, full]
+   Each version: [name, reps, how-to, load key or '']
+   ============================================================ */
+const EX = {
+    press: [
+        ['Counter push-up', '8–10', 'Hands on a kitchen counter, body straight. Lower your chest to the edge and push away.', ''],
+        ['Dumbbell floor press', '10–12', 'Lie on your back, knees bent. Press up until your arms are straight, then lower until your upper arms touch the floor.', 'press'],
+        ['Dumbbell floor press', '10–12', 'Lie on your back, knees bent. Press up until your arms are straight, then lower until your upper arms touch the floor.', 'press']],
+    pushup: [
+        ['Slow wall push-up', '8–12', 'Hands on the wall at chest height. Take 3 seconds in, 1 second out.', ''],
+        ['Incline push-up', '8–12', 'Hands on a sturdy bench or counter. Keep a straight line from head to heels.', ''],
+        ['Push-up', '10–15', 'Use rotating handles if you have them. Chest to just above the floor, body straight.', '']],
+    ohp: [
+        ['Seated shoulder press', '8–10', 'Sit tall in a sturdy chair. Press only as high as feels comfortable.', 'ohp'],
+        ['Seated shoulder press', '8–12', 'Sit tall, brace your stomach, and press overhead without leaning back.', 'ohp'],
+        ['Standing shoulder press', '8–12', 'Squeeze your glutes and press overhead without leaning back.', 'ohp']],
+    lateral: [
+        ['Seated lateral raise', '10–12', 'Lift out to the sides, no higher than your shoulders. Lower slowly.', 'small'],
+        ['Lateral raise', '12–15', 'Slight bend in the elbows. Lift to shoulder height and lower slowly.', 'small'],
+        ['Lateral raise', '12–15', 'Slight bend in the elbows. Lift to shoulder height and lower slowly.', 'small']],
+    closepress: [
+        ['Close-hand wall push-up', '8–12', 'Hands just inside shoulder width, elbows close to your sides.', ''],
+        ['Close-grip floor press', '10–12', 'Same as the floor press, with palms facing each other and elbows tight to your ribs.', 'press'],
+        ['Close-grip floor press', '10–12', 'Same as the floor press, with palms facing each other and elbows tight to your ribs.', 'press']],
+    diamond: [
+        ['Supported triceps kickback', '10–12 each', 'One hand on the counter. Upper arm still, straighten your elbow behind you.', 'small'],
+        ['Narrow incline push-up', '6–10', 'Hands close together on a bench or counter, elbows near your sides.', ''],
+        ['Diamond push-up', '6–12', 'Thumbs and first fingers touching. Drop to your knees if your form slips.', '']],
+    pull: [
+        ['Supported dumbbell row', '10–12 each', 'One hand on a chair back. Pull the weight to your hip and pause.', 'row'],
+        ['Assisted pull-up', '3–8', 'Use a band, or keep one foot on a sturdy chair. Check your bar is secure first. No bar? Do one-arm rows.', ''],
+        ['Pull-up, palms facing in', '3–8', 'Start from a full hang and pull your chest up. Check your bar is secure first. No bar? Do one-arm rows.', '']],
+    row: [
+        ['Seated two-arm row', '10–12', 'Sit on the front of a chair, lean forward with a flat back, and pull both weights to your ribs.', 'curl'],
+        ['One-arm dumbbell row', '10–12 each', 'Hand and knee on a bench or chair. Pull to your hip, not your shoulder.', 'row'],
+        ['One-arm dumbbell row', '10–12 each', 'Hand and knee on a bench or chair. Pull to your hip, not your shoulder.', 'row']],
+    fly: [
+        ['Seated reverse fly', '10–12', 'Lean forward over your knees. Open your arms and squeeze your shoulder blades.', 'small'],
+        ['Bent-over reverse fly', '12–15', 'Hinge at the hips with a flat back. Open your arms and squeeze your shoulder blades.', 'small'],
+        ['Bent-over reverse fly', '12–15', 'Hinge at the hips with a flat back. Open your arms and squeeze your shoulder blades.', 'small']],
+    curl: [
+        ['Seated alternating curl', '10–12 each', 'Elbows by your sides. No swinging.', 'curl'],
+        ['Alternating curl', '10–12 each', 'Elbows by your sides. No swinging.', 'curl'],
+        ['Alternating curl', '10–12 each', 'Elbows by your sides. No swinging.', 'curl']],
+    hammer: [
+        ['Seated hammer curl', '10–12', 'Palms facing each other the whole way.', 'curl'],
+        ['Hammer curl', '10–12', 'Palms facing each other the whole way.', 'curl'],
+        ['Hammer curl', '10–12', 'Palms facing each other the whole way.', 'curl']],
+    roll: [
+        ['Seated knee lift', '8–10 each', 'Sit tall on the front of a chair. Lift one knee without leaning back.', ''],
+        ['Bird dog', '8 each', 'On hands and knees, reach the opposite arm and leg. Hold for 2 seconds.', ''],
+        ['Kneeling ab wheel rollout', '5–10', 'Roll out only as far as your back stays flat. No wheel? Do bird dogs, 10 each side.', '']],
+    plank: [
+        ['Wall plank', '20–30 sec', 'Forearms on the wall, feet back, stomach tight.', ''],
+        ['Plank from knees', '20–40 sec', 'Forearms down, hips level, stomach tight. Keep breathing.', ''],
+        ['Plank', '30–60 sec', 'Forearms down, hips level, stomach tight. Keep breathing.', '']],
+    squat: [
+        ['Chair sit-to-stand', '8–12', 'Stand up from a sturdy chair and sit back down slowly. Use your hands if you need to.', ''],
+        ['Goblet squat to chair', '10–12', 'Hold one dumbbell at your chest. Touch the chair lightly, then stand.', 'goblet'],
+        ['Goblet squat', '12–15', 'Hold one dumbbell at your chest. Sit between your hips with your heels down.', 'goblet']],
+    rdl: [
+        ['Hip hinge, hands on thighs', '10', 'Slide your hands down your thighs as you push your hips back. Flat back. Stand tall.', ''],
+        ['Dumbbell Romanian deadlift', '10–12', 'Push your hips back, soft knees, weights close to your legs. Stop when your hamstrings feel tight.', 'rdl'],
+        ['Dumbbell Romanian deadlift', '10–12', 'Push your hips back, soft knees, weights close to your legs. Stop when your hamstrings feel tight.', 'rdl']],
+    lunge: [
+        ['Supported step-back', '8 each', 'Hold the counter. Step one foot back, tap, and return.', ''],
+        ['Supported split squat', '8 each', 'One hand on a wall. Lower straight down, halfway is fine.', ''],
+        ['Reverse lunge', '10 each', 'Step back and lower until both knees bend. Push through your front heel.', '']],
+    heel: [
+        ['Counter mini squat', '10', 'Hold the counter and bend your knees a quarter of the way.', ''],
+        ['Bodyweight squat to chair', '12', 'Slow down, light touch, stand up.', ''],
+        ['Heels-raised squat', '15', 'Bodyweight only, heels on a slant board. No board? Do regular bodyweight squats.', '']],
+    calf: [
+        ['Supported calf raise', '10–15', 'Hold the counter. Rise up, pause, and lower slowly.', ''],
+        ['Standing calf raise', '15–20', 'One hand on a wall. Rise up, pause, and lower slowly.', ''],
+        ['Dumbbell calf raise', '15–20', 'Rise up, pause, and lower slowly.', 'rdl']],
+    bridge: [
+        ['Standing hip extension', '10 each', 'Hold the counter. Move one leg straight back and squeeze. Stay upright.', ''],
+        ['Glute bridge', '12–15', 'On your back, feet flat. Lift your hips and squeeze for 1 second.', ''],
+        ['Dumbbell glute bridge', '12–15', 'Rest one dumbbell across your hips. Lift and squeeze for 1 second.', 'goblet']],
+    side: [
+        ['Suitcase hold', '20 sec each', 'Stand tall with one dumbbell at your side. Don\'t lean.', 'curl'],
+        ['Side plank from knees', '20 sec each', 'Forearm under your shoulder, hips lifted.', ''],
+        ['Side plank', '30 sec each', 'Forearm under your shoulder, hips lifted.', '']],
+    dead: [
+        ['Seated march', '10 each', 'Sit tall and lift your knees one at a time, slowly.', ''],
+        ['Dead bug, legs only', '8 each', 'On your back, lower back pressed down. Lower one heel at a time.', ''],
+        ['Dead bug', '10 each', 'On your back, lower back pressed down. Lower the opposite arm and leg.', '']],
+    triext: [
+        ['Supported triceps kickback', '10–12 each', 'One hand on the counter. Upper arm still, straighten your elbow behind you.', 'small'],
+        ['Lying triceps extension', '10–12', 'On your back, upper arms still. Bend at the elbows to lower the weights beside your ears.', 'small'],
+        ['Lying triceps extension', '12', 'On your back, upper arms still. Bend at the elbows to lower the weights beside your ears.', 'small']],
+    climb: [
+        ['March in place', '40 steps', 'Hold a chair back if you need to.', ''],
+        ['Counter knee drive', '20 total', 'Hands on the counter, body leaning. Bring one knee up at a time.', ''],
+        ['Mountain climber', '20 total', 'Hands under shoulders, hips level. Steady pace.', '']]
+};
+
+/* WEEK: title, then [exercise, sets] */
+const WEEK = [
+    {t: 'Chest, shoulders and triceps', ex: [['press',3],['pushup',3],['ohp',3],['lateral',3],['closepress',2],['diamond',2]]},
+    {t: 'Back, biceps and abs', ex: [['pull',3],['row',3],['fly',3],['curl',3],['hammer',3],['roll',2],['plank',2]]},
+    {t: 'Walk and stretch', walk: true},
+    {t: 'Legs and core', ex: [['squat',3],['rdl',3],['lunge',3],['heel',2],['calf',3],['bridge',3],['side',2],['dead',2]]},
+    {t: 'Upper body', ex: [['press',3],['pull',3],['lateral',3],['row',3],['curl',3],['triext',3],['pushup',2],['roll',2]]},
+    {t: 'Conditioning', circuit: ['heel','pushup','lunge','climb','plank']},
+    {t: 'Rest', rest: true}
+];
+const WALK = [
+    ['10–20 minute easy walk, split up if needed', '5 minutes of seated hip and ankle circles', '5 minutes of gentle arm raises and shoulder rolls', '5 minutes of seated calf and hamstring stretches'],
+    ['20–30 minute brisk walk', '5 minutes of hip mobility', '5 minutes of gentle shoulder mobility', '5 minutes of calf and hamstring stretches'],
+    ['30–45 minute brisk walk', '5 minutes of hip mobility', '5 minutes of gentle shoulder mobility', '5 minutes of calf and hamstring stretches']
+];
+const FINISH = ['5–10 minute easy walk', '15–20 minute walk', '20–30 minute walk'];
+const PHASES = [
+    [1, 2, 'Foundation', 'Two sets of each exercise with light weights. Learn the moves.'],
+    [3, 4, 'Development', 'All sets now. Keep the weights steady.'],
+    [5, 8, 'Muscle building', 'Add reps first, then weight.'],
+    [9, 11, 'Intensification', 'Your heaviest weeks. Keep every rep controlled.'],
+    [12, 12, 'Recovery', 'About half the sets. Let your body catch up.'],
+    [13, 13, 'Finish', 'Full sets at your week 11 weights, then retest on Day 90.']
+];
+/* Starting dumbbell weight as a share of body weight, by level */
+const LOAD = {
+    press: [.05,.09,.14], ohp: [.03,.06,.10], small: [.02,.03,.05], row: [.05,.10,.16],
+    curl: [.03,.06,.10], goblet: [.06,.10,.18], rdl: [.05,.09,.15]
+};
+const ONE_DB = ['goblet','row'];
+
+/* ============================================================
+   FOOD
+   ============================================================ */
+const PLATE = [
+    ['Half: vegetables and fruit', 'Fresh or frozen. Aim for two colors.'],
+    ['A quarter: protein', 'One to two palms of chicken, fish, eggs, lean meat, tofu or beans.'],
+    ['A quarter: whole grains or starch', 'A cupped hand or two of rice, oats, potato or whole-grain bread.'],
+    ['A little healthy fat', 'A thumb of olive oil or nuts, or a quarter of an avocado.']
+];
+const HABITS = [
+    'Eat protein at every meal rather than all at dinner.',
+    'Make water your main drink. Have more on hot days and training days.',
+    'Skip soda, energy drinks and sweet coffee. Keep added sugar under 10 grams a meal.',
+    'Keep sodium under 2,300 mg a day. Canned, frozen and deli foods are the big sources.',
+    'Eat a small snack with carbs and protein 1 to 2 hours before you train if you feel flat.',
+    'Limit alcohol. Sleep 7 to 9 hours.'
+];
+const MENU = [
+    ['Oatmeal with berries and walnuts, 2 eggs', 'Chicken, brown rice and black bean bowl with peppers and salsa', 'Baked salmon, roasted potatoes and broccoli', 'Plain Greek yogurt and an apple'],
+    ['Plain Greek yogurt with fruit, oats and pumpkin seeds', 'Turkey and avocado on whole-grain bread, side salad', 'Lean beef stir-fry with mixed vegetables and brown rice', 'Hummus with carrots and cucumber'],
+    ['2-egg veggie scramble and whole-grain toast', 'Lentil soup and a green salad with olive oil', 'Grilled chicken, sweet potato and green beans', 'Cottage cheese and pineapple'],
+    ['Overnight oats with banana and peanut butter', 'Tuna and white bean salad over greens, whole-grain crackers', 'Turkey chili with beans, side of corn', 'Orange and a small handful of almonds'],
+    ['Whole-grain toast, avocado and 2 eggs', 'Leftover turkey chili over a baked potato', 'Shrimp or tofu tacos on corn tortillas with cabbage slaw', 'Plain Greek yogurt and berries'],
+    ['Oatmeal with apple, cinnamon and a scoop of yogurt', 'Chicken wrap with vegetables and hummus. Match day: pack it in a cooler', 'Lean burger on a whole-grain bun with a big salad', 'Banana and a small handful of nuts'],
+    ['Veggie omelet with fruit', 'Quinoa bowl with chickpeas, cucumber, tomato and feta', 'Roast chicken, carrots and brown rice. Cook extra for Day 1', 'Cottage cheese and berries']
+];
+const MEAL = ['Breakfast', 'Lunch', 'Dinner', 'Snack'];
+const SWAPS = [
+    'No dairy: unsweetened soy yogurt or soy milk.',
+    'No fish or shellfish: chicken, turkey, eggs or tofu.',
+    'No nuts: sunflower or pumpkin seeds.',
+    'No gluten: rice, potatoes, corn tortillas and certified gluten-free oats.',
+    'No meat: tofu, tempeh, lentils or beans, about a cup of cooked beans per meal.'
+];
+
+/* ============================================================
+   PLAN LOGIC
+   ============================================================ */
+const $ = id => document.getElementById(id);
+const KEY = 'ma90plan';
+let plan = null;           // {ft,inch,lb,level,start,time,med,age,sex,done:[]}
+let week = 1;
+
+const level = () => plan ? plan.level : 1;
+const phaseOf = w => PHASES.find(p => w >= p[0] && w <= p[1]);
+const setsFor = (n, w) => w <= 2 ? Math.min(2, n) : w === 12 ? Math.ceil(n / 2) : n;
+const roundsFor = w => (w <= 2 || w === 12) ? 2 : 3;
+
+function bmi() { const h = plan.ft * 12 + plan.inch; return plan.lb * 703 / (h * h); }
+/* Above BMI 30, count only a quarter of the weight over BMI 25, so targets don't run high */
+function refLb() {
+    if (bmi() <= 30) return plan.lb;
+    const h = plan.ft * 12 + plan.inch, at25 = 25 * h * h / 703;
+    return at25 + 0.25 * (plan.lb - at25);
+}
+function loadText(key) {
+    if (!plan || !key) return '';
+    const w = Math.min(50, Math.max(5, Math.round(refLb() * LOAD[key][plan.level] / 5) * 5));
+    return 'Start around ' + w + ' lb' + (ONE_DB.includes(key) ? '' : ' per hand');
+}
+function parseDate(s) { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); }
+function dayDate(n) { const d = parseDate(plan.start); d.setDate(d.getDate() + n - 1); return d; }
+function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+
+/* Everything about one day, used by the page and the calendar */
+function getDay(n) {
+    const w = Math.ceil(n / 7), i = (n - 1) % 7, s = WEEK[i], L = level();
+    const out = {n, w, i, title: s.t, rows: [], before: '', after: '', check: ''};
+    if (s.ex) {
+        out.before = 'Warm up for 5–10 minutes: easy marching, arm circles and slow practice reps.';
+        out.rows = s.ex.map(([k, c]) => { const v = EX[k][L]; return {name: v[0], sets: setsFor(c, w) + ' × ' + v[1], cue: v[2], load: loadText(v[3])}; });
+    } else if (s.circuit) {
+        out.before = roundsFor(w) + ' rounds at a pace where you can still talk. Rest 90 seconds between rounds. Shooting a match today? Skip this if you\'re tired.';
+        out.rows = s.circuit.map(k => { const v = EX[k][L]; return {name: v[0], sets: v[1], cue: v[2], load: ''}; });
+        out.after = 'Finish with a ' + FINISH[L] + '.';
+    } else if (s.walk) {
+        out.rows = WALK[L].map(x => ({name: x, sets: '', cue: '', load: ''}));
+    } else {
+        out.before = 'No training today. Sleep well, prep some meals, and take an easy walk if you feel like it.';
+    }
+    if ([1, 30, 60, 90].includes(n)) {
+        out.check = (n === 1 ? 'Baseline test' : n === 90 ? 'Final test' : 'Day ' + n + ' check-in') +
+            ', after your warm-up: count your best set of ' + ['wall push-ups', 'incline push-ups', 'push-ups'][L] +
+            ' with good form, and how many times you can stand up from a chair in 30 seconds. Write both down.';
+    }
+    return out;
+}
+
+/* ---------- render ---------- */
+function rowHTML(r) {
+    return '<div class="ex"><b>' + r.name + '</b><span class="sets">' + r.sets + '</span>' +
+        (r.cue || r.load ? '<span class="cue">' + r.cue + (r.load ? ' <span class="load">' + r.load + '.</span>' : '') + '</span>' : '') + '</div>';
+}
+function mealsHTML(i) { return MENU[i].map((m, k) => '<p><strong>' + MEAL[k] + ':</strong> ' + m + '</p>').join(''); }
+
+function renderWeek() {
+    $('week').value = week;
+    $('prev').disabled = week === 1;
+    $('next').disabled = week === 13;
+    const p = phaseOf(week);
+    $('phase').innerHTML = '<strong>' + p[2] + '.</strong> ' + p[3];
+    const today = iso(new Date());
+    let html = '';
+    for (let n = (week - 1) * 7 + 1; n <= Math.min(90, week * 7); n++) {
+        const d = getDay(n), date = plan ? dayDate(n) : null;
+        const isToday = date && iso(date) === today, done = plan && plan.done.includes(n);
+        const open = isToday || (!plan && n === 1);
+        const label = date ? date.toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'}) + (isToday ? ' (today)' : '') : 'Day ' + n;
+        html += '<details class="day' + (done ? ' done' : '') + '"' + (open ? ' open' : '') + '><summary><span class="num">' + n + '</span><span class="day-t">' + d.title + '<small>' + label + '</small></span></summary><div class="day-b">' +
+            (d.check ? '<p><strong>' + d.check + '</strong></p>' : '') +
+            (d.before ? '<p>' + d.before + '</p>' : '') + d.rows.map(rowHTML).join('') +
+            (d.after ? '<p>' + d.after + '</p>' : '') +
+            (plan && plan.med ? '' : '<div class="meals">' + mealsHTML(d.i) + '</div>') +
+            (plan ? '<label class="donebox"><input type="checkbox" data-day="' + n + '"' + (done ? ' checked' : '') + '> Done</label>' : '') +
+            '</div></details>';
+    }
+    $('days').innerHTML = html;
+    renderProgress();
+}
+function renderProgress() {
+    $('progWrap').hidden = !plan;
+    if (!plan) return;
+    const c = plan.done.length;
+    $('progText').textContent = c + ' of 90 days done';
+    $('progBar').style.width = (c / 90 * 100) + '%';
+}
+function calories() {
+    if (!plan.age || !plan.sex) return null;
+    const kg = plan.lb / 2.2046, cm = (plan.ft * 12 + plan.inch) * 2.54;
+    const rest = 10 * kg + 6.25 * cm - 5 * plan.age + (plan.sex === 'm' ? 5 : -161);  // Mifflin-St Jeor
+    const maintain = rest * [1.35, 1.45, 1.55][plan.level];
+    const cut = bmi() >= 25;
+    const goal = cut ? Math.max(maintain * 0.85, rest, plan.sex === 'm' ? 1500 : 1200) : maintain;
+    const r = Math.round(goal / 50) * 50;
+    return {lo: r - (cut ? 0 : 100), hi: r + (cut ? 200 : 100), cut};
+}
+function renderTargets() {
+    const t = $('targets');
+    if (!plan) { t.innerHTML = '<p>Build your plan to see your daily protein target. The plate guide and menu below work for most healthy adults.</p>'; return; }
+    if (plan.med) { t.innerHTML = '<div class="warn"><strong>Your numbers should come from your care team.</strong> You ticked the health box, so there are no calorie or protein targets here, and the menu is left off your calendar. Take the printable guide to your doctor or dietitian and ask what to change. With kidney disease, even healthy foods here such as beans, potatoes, dairy and whole grains may need limits.</div>'; return; }
+    if (bmi() < 18.5) { t.innerHTML = '<div class="warn"><strong>Focus on eating enough.</strong> Your weight is on the low side for your height, so this is not the time to cut food. Eat three meals plus snacks, and check in with your doctor before you start.</div>'; return; }
+    const kg = refLb() / 2.2046, lo = Math.round(kg * 1.2 / 5) * 5, hi = Math.round(kg * 1.6 / 5) * 5, c = calories();
+    t.innerHTML = '<div class="targets">' +
+        '<div class="target"><b>' + lo + '–' + hi + ' g</b><span>protein a day, about ' + Math.round(lo / 4 / 5) * 5 + '–' + Math.round(hi / 4 / 5) * 5 + ' g at each meal and snack</span></div>' +
+        (c ? '<div class="target"><b>' + c.lo.toLocaleString() + '–' + c.hi.toLocaleString() + '</b><span>calories a day, ' + (c.cut ? 'a small cut to lose fat slowly' : 'about enough to hold your weight while you build') + '</span></div>'
+           : '<div class="target"><b>Calories</b><span>Add your age and sex in the form for an estimate</span></div>') +
+        '</div><p class="note">Protein follows the 2025–2030 U.S. Dietary Guidelines (1.2 to 1.6 g per kg). ' + (c ? 'Calories use the Mifflin-St Jeor formula and can be off by a few hundred. If you lose more than 2 pounds a week or feel run down, eat more.' : '') + '</p>';
+}
+function renderAll() {
+    const names = ['Limited', 'Moderate', 'Full'];
+    $('planSummary').innerHTML = plan
+        ? '<strong>' + names[plan.level] + ' mobility.</strong> Day 1 is ' + dayDate(1).toLocaleDateString('en-US', {weekday: 'long', month: 'long', day: 'numeric'}) + ' and Day 90 is ' + dayDate(90).toLocaleDateString('en-US', {weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'}) + '. Starting weights are a first guess from your size and level. Go lighter if you can\'t finish with two reps to spare.'
+        : 'This is the moderate version. Build your plan above to get your own exercises, starting weights and dates.';
+    $('medPlan').hidden = !(plan && plan.med);
+    $('calNo').hidden = !!plan; $('calYes').hidden = !plan;
+    if (plan) renderGoogle();
+    renderTargets(); renderWeek();
+}
+
+/* ---------- calendar ---------- */
+function dayText(d, meals) {
+    let s = '';
+    if (d.check) s += d.check + '\n\n';
+    if (d.before) s += d.before + '\n\n';
+    s += d.rows.map(r => '• ' + r.name + (r.sets ? ': ' + r.sets : '') + (r.load ? ' (' + r.load.toLowerCase() + ')' : '')).join('\n');
+    if (d.after) s += '\n\n' + d.after;
+    if (meals) s += '\n\nFOOD TODAY\n' + MENU[d.i].map((m, k) => MEAL[k] + ': ' + m).join('\n');
+    return s.trim() + '\n\nHow-to for each exercise: https://marcusarmed.com/bodies-by-marcus.html';
+}
+const stamp = d => iso(d).replace(/-/g, '');
+function times(n) {
+    const a = dayDate(n), [h, m] = plan.time.split(':').map(Number);
+    a.setHours(h, m, 0, 0);
+    const b = new Date(a.getTime() + 45 * 60000);
+    const f = x => stamp(x) + 'T' + String(x.getHours()).padStart(2, '0') + String(x.getMinutes()).padStart(2, '0') + '00';
+    return [f(a), f(b)];
+}
+function fold(line) {                       // calendar lines max out at 75 bytes
+    const enc = new TextEncoder(); let out = '', cur = '', size = 0;
+    for (const ch of line) {
+        const b = enc.encode(ch).length;
+        if (size + b > 73) { out += cur + '\r\n '; cur = ''; size = 1; }
+        cur += ch; size += b;
+    }
+    return out + cur;
+}
+function buildICS() {
+    const esc = s => s.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n');
+    const now = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+    const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Marcus Armed//90-Day Body Transformation//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:Bodies By Marcus'];
+    for (let n = 1; n <= 90; n++) {
+        const d = getDay(n), rest = d.i === 6;
+        L.push('BEGIN:VEVENT', 'UID:ma90-' + stamp(dayDate(1)) + '-day' + n + '@marcusarmed.com', 'DTSTAMP:' + now);
+        if (rest) {
+            const e = dayDate(n); e.setDate(e.getDate() + 1);
+            L.push('DTSTART;VALUE=DATE:' + stamp(dayDate(n)), 'DTEND;VALUE=DATE:' + stamp(e));
+        } else { const [a, b] = times(n); L.push('DTSTART:' + a, 'DTEND:' + b); }
+        L.push('SUMMARY:' + esc('Day ' + n + ': ' + d.title), 'DESCRIPTION:' + esc(dayText(d, !plan.med)), 'TRANSP:' + (rest ? 'TRANSPARENT' : 'OPAQUE'));
+        if (!rest) L.push('BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc('Day ' + n + ': ' + d.title), 'TRIGGER:-PT30M', 'END:VALARM');
+        L.push('END:VEVENT');
+    }
+    L.push('END:VCALENDAR');
+    return L.map(fold).join('\r\n') + '\r\n';
+}
+function renderGoogle() {
+    let h = '';
+    for (let i = 1; i <= 6; i++) {
+        const d = getDay(14 + i); d.check = '';   // week 3 shows the full number of sets
+        const [a, b] = times(i);
+        const extra = d.i === 2 ? '' : '\n\nWeeks 1–2 and 12: ' + (d.i === 5 ? 'do 2 rounds.' : 'do 2 sets of the 3-set exercises' + '; in week 12, 1 set of the 2-set ones.');
+        const q = new URLSearchParams({action: 'TEMPLATE', text: 'Bodies By Marcus: ' + d.title, dates: a + '/' + b, details: dayText(d, false) + extra, recur: 'RRULE:FREQ=WEEKLY;COUNT=13'});
+        h += '<a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?' + q.toString().replace(/&/g, '&amp;') + '">' + dayDate(i).toLocaleDateString('en-US', {weekday: 'long'}) + ': ' + d.title + '</a>';
+    }
+    $('glinks').innerHTML = h;
+}
+
+/* ---------- saving on this device ---------- */
+function save() { try { localStorage.setItem(KEY, JSON.stringify(plan)); } catch (e) {} }
+function load() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
+
+/* ---------- events ---------- */
+$('form').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => $(id).value.trim() === '' ? NaN : Number($(id).value);
+    const ft = v('ft'), inch = $('inch').value.trim() === '' ? 0 : v('inch'), lb = v('lb'), age = v('age');
+    let msg = '', bad = '';
+    if (!(ft >= 4 && ft <= 7 && Number.isInteger(ft)) || !(inch >= 0 && inch < 12)) { msg = 'Enter your height in feet and inches, such as 5 and 10.'; bad = 'ft'; }
+    else if (!(lb >= 80 && lb <= 600)) { msg = 'Enter your weight in pounds, between 80 and 600.'; bad = 'lb'; }
+    else if (!$('start').value) { msg = 'Pick a date for Day 1.'; bad = 'start'; }
+    else if (!$('time').value) { msg = 'Pick a workout time.'; bad = 'time'; }
+    else if (age < 18) { msg = 'This plan is for adults 18 and over. If you\'re younger, talk to a parent and your doctor before you train or change how you eat.'; bad = 'age'; }
+    else if (!isNaN(age) && !(age <= 100)) { msg = 'Check your age, or leave it blank.'; bad = 'age'; }
+    $('err').hidden = !msg; $('err').textContent = msg;
+    if (msg) { $(bad).focus(); return; }
+    const keep = plan && plan.start === $('start').value ? plan.done : [];
+    plan = {ft, inch, lb, level: Number(document.querySelector('input[name=level]:checked').value), start: $('start').value, time: $('time').value, med: $('med').checked, age: isNaN(age) ? 0 : age, sex: $('sex').value, done: keep};
+    save(); week = currentWeek(); renderAll();
+    $('plan').scrollIntoView();
+});
+function currentWeek() {
+    const diff = Math.round((parseDate(iso(new Date())) - parseDate(plan.start)) / 86400000);
+    return diff >= 0 && diff < 90 ? Math.floor(diff / 7) + 1 : 1;
+}
+$('ics').addEventListener('click', () => {
+    const url = URL.createObjectURL(new Blob([buildICS()], {type: 'text/calendar;charset=utf-8'}));
+    const a = document.createElement('a');
+    a.href = url; a.download = 'bodies-by-marcus.ics';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+});
+$('week').innerHTML = Array.from({length: 13}, (_, i) => '<option value="' + (i + 1) + '">Week ' + (i + 1) + ': days ' + (i * 7 + 1) + '–' + Math.min(90, i * 7 + 7) + '</option>').join('');
+$('week').addEventListener('change', e => { week = Number(e.target.value); renderWeek(); });
+$('prev').addEventListener('click', () => { week--; renderWeek(); });
+$('next').addEventListener('click', () => { week++; renderWeek(); });
+$('days').addEventListener('change', e => {
+    const n = Number(e.target.dataset.day); if (!n) return;
+    plan.done = plan.done.filter(x => x !== n); if (e.target.checked) plan.done.push(n);
+    e.target.closest('.day').classList.toggle('done', e.target.checked);
+    save(); renderProgress();
+});
+$('clear').addEventListener('click', () => { try { localStorage.removeItem(KEY); } catch (e) {} plan = null; week = 1; $('form').reset(); setStart(); renderAll(); window.scrollTo(0, 0); });
+
+/* ---------- first load ---------- */
+function setStart() { const d = new Date(); d.setDate(d.getDate() + ((8 - d.getDay()) % 7 || 7)); $('start').value = iso(d); }
+$('plate').innerHTML = PLATE.map(p => '<div><strong>' + p[0] + '</strong><br>' + p[1] + '</div>').join('');
+$('habits').innerHTML = HABITS.map(x => '<li>' + x + '</li>').join('');
+$('swaps').innerHTML = SWAPS.map(x => '<li>' + x + '</li>').join('');
+$('menu').innerHTML = MENU.map((m, i) => '<details class="day"><summary><span class="num">' + (i + 1) + '</span><span class="day-t">Menu day ' + (i + 1) + '<small>Goes with ' + WEEK[i].t.toLowerCase() + '</small></span></summary><div class="day-b"><div class="meals">' + mealsHTML(i) + '</div></div></details>').join('');
+setStart();
+plan = load();
+if (plan) {
+    ['ft','inch','lb','start','time','sex'].forEach(k => $(k).value = plan[k]);
+    $('age').value = plan.age || ''; $('med').checked = plan.med;
+    document.querySelector('input[name=level][value="' + plan.level + '"]').checked = true;
+    week = currentWeek();
+}
+renderAll();
+</script>
+</body>
+</html>
