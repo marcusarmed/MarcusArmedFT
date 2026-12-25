@@ -8,8 +8,11 @@
     <meta name="description" content="Bodies By Marcus: a free 90-day home workout plan from Marcus Armed. Enter your height, weight and mobility level, add every workout to your calendar, and follow the daily nutrition guide.">
     <meta property="og:title" content="Bodies By Marcus: 90-Day Body Transformation">
     <meta property="og:description" content="A home workout plan fitted to your height, weight and mobility level, with calendar download and daily nutrition guide.">
-    <meta property="og:image" content="https://marcusarmed.com/logo.png">
+    <meta property="og:image" content="https://marcusarmed.com/brand/share.png">
     <link rel="canonical" href="https://marcusarmed.com/bodies-by-marcus.html">
+    <link rel="icon" href="/brand/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <title>Bodies By Marcus: 90-Day Body Transformation | Marcus Armed</title>
 
     <!-- Google Analytics -->
@@ -65,7 +68,8 @@
             letter-spacing: 0.1em; text-transform: uppercase;
             color: var(--white); text-decoration: none; white-space: nowrap;
         }
-        .topbar-back span { color: var(--orange); }
+        .topbar-back { display: flex; align-items: center; gap: 0.5rem; }
+        .brand-logo { height: 30px; width: auto; display: block; }
         .topbar nav { display: flex; gap: 1rem; }
         .topbar nav a {
             font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 0.95rem;
@@ -226,7 +230,7 @@
 <body>
 
     <div class="topbar">
-        <a href="index.html" class="topbar-back">← Marcus <span>Armed</span></a>
+        <a href="index.html" class="topbar-back" aria-label="Back to Marcus Armed home">← <picture><source media="(max-width: 560px)" srcset="brand/mark.svg" width="232" height="242"><img src="brand/logo-nav.svg" alt="Marcus Armed" width="1229" height="242" class="brand-logo"></picture></a>
         <nav aria-label="Page sections">
             <a href="#plan">Plan</a>
             <a href="#nutrition">Food</a>
