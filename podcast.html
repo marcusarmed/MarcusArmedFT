@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b0b0c">
+    <title>The Perfect Double Podcast | Marcus Armed</title>
+    <meta name="description" content="The Perfect Double: a USPSA competition shooting podcast with Marcus Armed and Sami 'Habibi' Saleh. Every episode, guest and clip in one place.">
+    <link rel="canonical" href="https://marcusarmed.com/podcast.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="The Perfect Double Podcast">
+    <meta property="og:description" content="Where speed meets accuracy. Every episode, guest and clip in one place.">
+    <meta property="og:url" content="https://marcusarmed.com/podcast.html">
+    <meta property="og:image" content="https://marcusarmed.com/brand/perfect-double.jpg">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="/brand/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/brand/apple-touch-icon-2026.png" sizes="180x180">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastSeries",
+  "name": "The Perfect Double",
+  "url": "https://marcusarmed.com/podcast.html",
+  "image": "https://marcusarmed.com/brand/perfect-double.jpg",
+  "description": "A competition shooting podcast about USPSA performance and getting better, hosted by Marcus Armed and Sami \"Habibi\" Saleh.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Marcus Armed"
+    },
+    {
+      "@type": "Person",
+      "name": "Sami Saleh"
+    }
+  ],
+  "sameAs": [
+    "https://open.spotify.com/show/2IBm0AjYpt9NbBjao68r7N",
+    "https://www.youtube.com/@ThePerfectDouble",
+    "https://www.instagram.com/the_perfect_double_"
+  ]
+}
+    </script>
+    <style>
+        :root {
+            --black: #000;
+            --ink: #0b0b0c;
+            --panel: #17171a;
+            --line: #2d2b27;
+            --gold: #e9b130;
+            --gold-2: #f7cf62;
+            --text: #f3f0e9;
+            --muted: #b3ada1;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Barlow', sans-serif; font-size: 1.0625rem; background: var(--ink); color: var(--text); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+        img { display: block; max-width: 100%; }
+        a { color: var(--gold); }
+        a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--gold-2); outline-offset: 2px; }
+        ul, ol { list-style: none; }
+        .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+        /* ── TOP BAR ── */
+        .topbar { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; padding: 0.6rem 1.25rem; background: var(--ink); border-bottom: 2px solid var(--gold); }
+        .brand-logo { height: 30px; width: auto; }
+        .topbar nav { display: flex; gap: 1.1rem; }
+        .topbar nav a { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 1.05rem; color: var(--text); text-decoration: none; padding: 0.5rem 0; }
+        .topbar nav a:hover { color: var(--gold); }
+
+        .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.6rem 1.4rem; font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 1.05rem; border: 2px solid var(--gold); border-radius: 4px; text-decoration: none; cursor: pointer; background: transparent; color: var(--gold); }
+        .btn.solid { background: var(--gold); color: var(--black); }
+        .btn:hover { background: var(--gold-2); border-color: var(--gold-2); color: var(--black); }
+        .btns { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.4rem; }
+
+        .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
+        section { padding: 3.25rem 0; scroll-margin-top: 50px; }
+        section + section { border-top: 1px solid var(--line); }
+        h2 { font-family: 'Oswald', sans-serif; font-weight: 600; font-size: clamp(1.75rem, 5vw, 2.4rem); line-height: 1.1; margin-bottom: 1.4rem; text-wrap: balance; }
+        h3 { font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 1.2rem; line-height: 1.25; }
+
+        /* ── HERO ── */
+        .hero { background: var(--black); border-bottom: 1px solid var(--line); }
+        .hero .wrap { display: grid; align-items: center; padding-bottom: 2.5rem; }
+        .hero img { width: 100%; max-width: 430px; height: auto; margin: 0 auto; }
+        .hero .tag { font-family: 'Oswald', sans-serif; font-weight: 600; font-size: clamp(1.9rem, 6vw, 3.1rem); line-height: 1.1; text-wrap: balance; }
+        .hero .lede { margin-top: 0.9rem; max-width: 34rem; font-size: 1.15rem; color: var(--muted); }
+        .facts { margin-top: 1.4rem; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 1.15rem; color: var(--gold); }
+        @media (min-width: 820px) { .hero .wrap { grid-template-columns: 1fr 1fr; gap: 2rem; padding-bottom: 1rem; } .hero img { max-width: 520px; } }
+
+        /* ── VIDEO ── */
+        .player, .reel { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--black); border-radius: 6px; }
+        .player img, .player iframe, .reel img { width: 100%; height: 100%; object-fit: cover; border: 0; display: block; }
+        .player.tall, .reel.tall { aspect-ratio: 9 / 16; }
+        .play { position: absolute; right: 12px; bottom: 12px; width: 52px; height: 52px; border-radius: 50%; background: var(--gold); box-shadow: 0 4px 18px rgba(0,0,0,.55); transition: background .15s; }
+        .play::after { content: ''; position: absolute; left: 20px; top: 15px; border-left: 17px solid var(--black); border-top: 11px solid transparent; border-bottom: 11px solid transparent; }
+        .tall .play { right: auto; bottom: auto; left: 50%; top: 50%; margin: -26px 0 0 -26px; }
+        .player:hover .play, .reel:hover .play { background: var(--gold-2); }
+
+        .latest { display: grid; gap: 1.5rem; align-items: center; }
+        @media (min-width: 820px) { .latest { grid-template-columns: 1.45fr 1fr; gap: 2.25rem; } }
+        .latest h3 { font-size: 1.7rem; }
+        .latest .with { color: var(--gold); font-weight: 600; margin: 0.2rem 0 0.8rem; }
+
+        .clips { display: grid; grid-auto-flow: column; grid-auto-columns: min(56vw, 220px); gap: 1.1rem; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 1rem; margin-right: -1.25rem; padding-right: 1.25rem; scrollbar-color: var(--gold) var(--panel); }
+        .clips li { scroll-snap-align: start; }
+        .clips:focus-visible { outline: 3px solid var(--gold-2); outline-offset: 4px; }
+        .more-clips { margin-top: 0.5rem; }
+        .more-clips a { display: inline-block; font-weight: 600; padding: 0.5rem 0; }
+        .clips h3, .top h3 { margin-top: 0.75rem; }
+        .clips p, .top p { color: var(--muted); }
+        .sub { font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 1.35rem; margin: 2.5rem 0 1rem; }
+        .top { display: grid; gap: 1.5rem; }
+        @media (min-width: 700px) { .top { grid-template-columns: repeat(3, 1fr); gap: 1.25rem; } }
+
+        /* ── GUESTS ── */
+        .guests { display: grid; column-gap: 2.5rem; }
+        @media (min-width: 640px) { .guests { grid-template-columns: 1fr 1fr; } }
+        @media (min-width: 960px) { .guests { grid-template-columns: 1fr 1fr 1fr; } }
+        .guests li { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto 1fr; gap: 0 1rem; padding: 0.75rem 0; border-bottom: 1px solid var(--line); }
+        .guests strong { font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 1.12rem; }
+        .guests span { color: var(--muted); font-size: 0.98rem; }
+        .guests .g-eps { grid-column: 2; grid-row: 1 / span 2; align-self: center; display: flex; flex-direction: column; text-align: right; }
+        .g-eps a { font-weight: 600; padding: 0.25rem 0; white-space: nowrap; }
+
+        /* ── EPISODES ── */
+        .tools { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; }
+        .tools input { flex: 1 1 240px; min-height: 48px; padding: 0 1rem; font: inherit; color: var(--text); background: var(--panel); border: 1px solid #5b564b; border-radius: 4px; }
+        .tools input::placeholder { color: var(--muted); }
+        .seg { display: flex; border: 1px solid #5b564b; border-radius: 4px; overflow: hidden; }
+        .seg button { min-height: 46px; padding: 0 1rem; font: inherit; font-weight: 600; background: transparent; color: var(--text); border: 0; cursor: pointer; }
+        .seg button[aria-pressed="true"] { background: var(--gold); color: var(--black); }
+        .ep { display: grid; grid-template-columns: 116px 1fr; gap: 0.7rem 1rem; padding: 1.25rem 0; border-top: 1px solid var(--line); scroll-margin-top: 60px; }
+        .ep[hidden] { display: none; }
+        .ep:target { background: var(--panel); box-shadow: 0 0 0 0.75rem var(--panel); }
+        .ep-art { aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden; background: var(--black); border: 1px solid var(--line); display: grid; place-items: center; align-self: start; }
+        .ep-art img { width: 100%; height: 100%; object-fit: cover; }
+        .ep-art span { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 1.9rem; line-height: 1; color: var(--gold); }
+        .ep-meta { font-size: 0.95rem; color: var(--muted); }
+        .ep-guest { color: var(--gold); font-weight: 600; }
+        .ep-body { grid-column: 1 / -1; }
+        .ep-links { display: flex; gap: 1.5rem; }
+        .ep-links a { font-weight: 600; padding: 0.55rem 0; }
+        @media (min-width: 700px) { .ep { grid-template-columns: 200px 1fr; } .ep-art { grid-row: 1 / span 2; } .ep-body { grid-column: 2; max-width: 44rem; } .ep-links a { padding: 0.35rem 0; } }
+        .none { padding: 1.5rem 0; color: var(--muted); }
+        #more { margin-top: 1rem; width: 100%; }
+
+        /* ── HOSTS ── */
+        .hosts { display: grid; gap: 2rem; }
+        @media (min-width: 700px) { .hosts { grid-template-columns: 1fr 1fr; gap: 3rem; } }
+        .hosts h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+        .hosts p + p { margin-top: 0.6rem; }
+        .aside { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); }
+        .contact { background: var(--black); }
+        .contact p { max-width: 38rem; }
+        .contact h2 { margin-bottom: 0.7rem; }
+        .follow { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; }
+        .follow a { font-weight: 600; padding: 0.4rem 0; }
+        footer { padding: 1.5rem 1.25rem; text-align: center; font-size: 0.95rem; color: var(--muted); border-top: 2px solid var(--gold); }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .play { transition: none; } }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        <a href="index.html"><picture><source media="(max-width: 560px)" srcset="brand/mark.svg" width="232" height="242"><img src="brand/logo-nav.svg" alt="Marcus Armed home" width="1229" height="242" class="brand-logo"></picture></a>
+        <nav aria-label="Podcast"><a href="#clips">Clips</a><a href="#guests">Guests</a><a href="#episodes">Episodes</a></nav>
+    </div>
+
+    <header class="hero">
+        <div class="wrap">
+            <img src="brand/perfect-double.jpg" alt="Perfect Double. Habibi Tactical and Marcus Armed." width="640" height="640">
+            <div>
+                <h1 class="sr-only">The Perfect Double Podcast</h1>
+                <p class="tag">Where speed meets accuracy</p>
+                <p class="lede">A competition shooting podcast about USPSA and the work of getting better, from your first match to Nationals. Hosted by Marcus Armed and Sami “Habibi” Saleh.</p>
+                <p class="facts">30 episodes · 22 guests · 35 hours</p>
+                <div class="btns">
+                    <a class="btn solid" href="https://open.spotify.com/show/2IBm0AjYpt9NbBjao68r7N" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+                    <a class="btn" href="https://www.youtube.com/@ThePerfectDouble" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- LATEST EPISODE -->
+        <section id="latest">
+            <div class="wrap">
+                <h2>Latest episode</h2>
+                <div class="latest">
+                    <a class="player " data-yt="rGsIMzhsrAA" href="https://www.youtube.com/watch?v=rGsIMzhsrAA" target="_blank" rel="noopener noreferrer" aria-label="Play episode 30, Billy Barton"><img src="https://i.ytimg.com/vi/rGsIMzhsrAA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a>
+                    <div>
+                        <h3>Ep 30: Behind the Trigger</h3>
+                        <p class="with">With Billy Barton</p>
+                        <p>From shooting in the woods as a kid to national-level competitor. Billy covers 32 matches in his first six months, chasing Grand Master, and the training gear he builds.</p>
+                        <div class="btns"><a class="btn solid" href="https://open.spotify.com/episode/2DgKqGktBjUhntgt3zbY9t" target="_blank" rel="noopener noreferrer">Play on Spotify</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLIPS: Instagram Reels open on Instagram, YouTube Shorts play on the page.
+             To add a Reel, copy an <li>, swap the Reel link, and save its cover as brand/clip-(reel id).jpg -->
+        <section id="clips">
+            <div class="wrap">
+                <h2>Clips</h2>
+                <ul class="clips" tabindex="0" aria-label="Clips, scroll sideways for more">
+                    <li><a class="reel tall" href="https://www.instagram.com/reel/DaSp5mPOs28/" target="_blank" rel="noopener noreferrer" aria-label="Watch on Instagram: do classifiers measure skill, with Jay Beal"><img src="brand/clip-DaSp5mPOs28.jpg" alt="" loading="lazy" width="339" height="601"><span class="play" aria-hidden="true"></span></a><h3>Do classifiers really measure skill?</h3><p>Jay Beal, <a href="#ep-13">Ep&nbsp;13</a></p></li>
+                    <li><a class="reel tall" href="https://www.instagram.com/reel/DeO6ALZPkYH/" target="_blank" rel="noopener noreferrer" aria-label="Watch on Instagram: why you should compete, with Scott Jedlinski"><img src="brand/clip-DeO6ALZPkYH.jpg" alt="" loading="lazy" width="339" height="601"><span class="play" aria-hidden="true"></span></a><h3>Compete to find your weak spots</h3><p>Scott Jedlinski, <a href="#ep-23">Ep&nbsp;23</a></p></li>
+                    <li><a class="reel tall" href="https://www.instagram.com/reel/DcdonyIOwcI/" target="_blank" rel="noopener noreferrer" aria-label="Watch on Instagram: Carry Optics versus Limited Optics, with Billy Herrington"><img src="brand/clip-DcdonyIOwcI.jpg" alt="" loading="lazy" width="339" height="601"><span class="play" aria-hidden="true"></span></a><h3>Carry Optics vs. Limited Optics</h3><p>Billy Herrington, <a href="#ep-20">Ep&nbsp;20</a></p></li>
+                    <li><a class="reel tall" href="https://www.instagram.com/reel/DezDq3tRZLh/" target="_blank" rel="noopener noreferrer" aria-label="Watch on Instagram: one match and you are hooked, with Maxwell McNutt"><img src="brand/clip-DezDq3tRZLh.jpg" alt="" loading="lazy" width="339" height="601"><span class="play" aria-hidden="true"></span></a><h3>One match and you’re hooked</h3><p>Maxwell McNutt, <a href="#ep-25">Ep&nbsp;25</a></p></li>
+                    <li><a class="reel tall" href="https://www.instagram.com/reel/Df-gqKFvvnM/" target="_blank" rel="noopener noreferrer" aria-label="Watch on Instagram: the gun bunny dilemma, with FuddShotMoose"><img src="brand/clip-Df-gqKFvvnM.jpg" alt="" loading="lazy" width="339" height="601"><span class="play" aria-hidden="true"></span></a><h3>The gun bunny dilemma</h3><p>FuddShotMoose, <a href="#ep-27">Ep&nbsp;27</a></p></li>
+                    <li><a class="player tall" data-yt="acTG6ied1rs" href="https://www.youtube.com/shorts/acTG6ied1rs" target="_blank" rel="noopener noreferrer" aria-label="Play clip: the mental game with Rob Epifania"><img src="https://i.ytimg.com/vi/acTG6ied1rs/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a><h3>The mental game</h3><p>Rob Epifania, <a href="#ep-4">Ep&nbsp;4</a></p></li>
+                    <li><a class="player tall" data-yt="IKAKaXUG4kM" href="https://www.youtube.com/shorts/IKAKaXUG4kM" target="_blank" rel="noopener noreferrer" aria-label="Play clip: an instructor&#x27;s responsibility"><img src="https://i.ytimg.com/vi/IKAKaXUG4kM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a><h3>An instructor’s responsibility</h3><p>Exploring every technique</p></li>
+                </ul>
+                <p class="more-clips"><a href="https://www.instagram.com/the_perfect_double_" target="_blank" rel="noopener noreferrer">More clips on Instagram</a></p>
+                <p class="sub">Most-watched conversations</p>
+                <div class="top">
+                <div><a class="player " data-yt="U5a_ZnVQ1nA" href="https://www.youtube.com/watch?v=U5a_ZnVQ1nA" target="_blank" rel="noopener noreferrer" aria-label="Play episode 14, Shooting the Fast Lane"><img src="https://i.ytimg.com/vi/U5a_ZnVQ1nA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a><h3>Mason Lane</h3><p>Ep 14 · Shooting the Fast Lane</p></div>
+                <div><a class="player " data-yt="kCuJPiYQJW4" href="https://www.youtube.com/watch?v=kCuJPiYQJW4" target="_blank" rel="noopener noreferrer" aria-label="Play episode 11, More Than a Shooter"><img src="https://i.ytimg.com/vi/kCuJPiYQJW4/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a><h3>Brennah Gaston</h3><p>Ep 11 · More Than a Shooter</p></div>
+                <div><a class="player " data-yt="NrgA69ywwKA" href="https://www.youtube.com/watch?v=NrgA69ywwKA" target="_blank" rel="noopener noreferrer" aria-label="Play episode 13, Growing Hit Factors"><img src="https://i.ytimg.com/vi/NrgA69ywwKA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a><h3>Jay Beal</h3><p>Ep 13 · Growing Hit Factors</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GUESTS -->
+        <section id="guests">
+            <div class="wrap">
+                <h2>Special guests</h2>
+                <ul class="guests">
+                <li><strong>Billy Barton</strong><span>CO, LO and PCC Grand Master, instructor</span><span class="g-eps"><a href="#ep-30">Ep 30</a></span></li>
+                <li><strong>Kenna Runs Guns</strong><span>United Team shooter</span><span class="g-eps"><a href="#ep-29">Ep 29</a></span></li>
+                <li><strong>Mr. Shot in Frame</strong><span>Shooter and photographer</span><span class="g-eps"><a href="#ep-28">Ep 28</a></span></li>
+                <li><strong>FuddShotMoose</strong><span>Limited Optics competitor</span><span class="g-eps"><a href="#ep-27">Ep 27</a></span></li>
+                <li><strong>Todd and Dale</strong><span>Jacob Grey Firearms</span><span class="g-eps"><a href="#ep-26">Ep 26</a></span></li>
+                <li><strong>Maxwell McNutt</strong><span>Carolina Classic champion</span><span class="g-eps"><a href="#ep-25">Ep 25</a></span></li>
+                <li><strong>Brennah Gaston</strong><span>CZ-sponsored competitor</span><span class="g-eps"><a href="#ep-11">Ep 11</a> <a href="#ep-24">Ep 24</a></span></li>
+                <li><strong>Scott Jedlinski</strong><span>The Modern Samurai</span><span class="g-eps"><a href="#ep-23">Ep 23</a></span></li>
+                <li><strong>Chris Spence</strong><span>PCC shooter and world traveler</span><span class="g-eps"><a href="#ep-21">Ep 21</a></span></li>
+                <li><strong>Billy Herrington</strong><span>Area 6 Match Director</span><span class="g-eps"><a href="#ep-20">Ep 20</a></span></li>
+                <li><strong>Luke Elwood</strong><span>USPSA CRO and IPSC range officer</span><span class="g-eps"><a href="#ep-19">Ep 19</a></span></li>
+                <li><strong>Tim Herron</strong><span>Instructor and national competitor</span><span class="g-eps"><a href="#ep-18">Ep 18</a></span></li>
+                <li><strong>Jake Scheuch</strong><span>Grand Master, Bull Creek Tactical</span><span class="g-eps"><a href="#ep-17">Ep 17</a></span></li>
+                <li><strong>Erie Whipple</strong><span>Grand Master and firefighter</span><span class="g-eps"><a href="#ep-17">Ep 17</a></span></li>
+                <li><strong>Angel Sanchez</strong><span>Top USPSA competitor</span><span class="g-eps"><a href="#ep-9">Ep 9</a> <a href="#ep-16">Ep 16</a></span></li>
+                <li><strong>Ashton Hammond</strong><span>Top USPSA competitor</span><span class="g-eps"><a href="#ep-15">Ep 15</a></span></li>
+                <li><strong>Mason Lane</strong><span>IPSC Production World Champion</span><span class="g-eps"><a href="#ep-14">Ep 14</a></span></li>
+                <li><strong>Jay Beal</strong><span>Top USPSA competitor</span><span class="g-eps"><a href="#ep-13">Ep 13</a></span></li>
+                <li><strong>Mike Pan</strong><span>Limited Optics Grand Master</span><span class="g-eps"><a href="#ep-12">Ep 12</a></span></li>
+                <li><strong>Matt Gay</strong><span>Competitive shooter</span><span class="g-eps"><a href="#ep-7">Ep 7</a></span></li>
+                <li><strong>Rob Epifania</strong><span>Grand Master, mental performance coach</span><span class="g-eps"><a href="#ep-4">Ep 4</a></span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- EPISODES: newest first. To add one, copy an <li class="ep"> block to the top -->
+        <section id="episodes">
+            <div class="wrap">
+                <h2>All episodes</h2>
+                <div class="tools">
+                    <label class="sr-only" for="q">Search episodes</label>
+                    <input id="q" type="search" placeholder="Search a guest or topic" autocomplete="off">
+                    <div class="seg" role="group" aria-label="Filter episodes">
+                        <button type="button" data-f="all" aria-pressed="true">All</button>
+                        <button type="button" data-f="yes" aria-pressed="false">Guests</button>
+                        <button type="button" data-f="no" aria-pressed="false">Just us</button>
+                    </div>
+                </div>
+                <ol id="list" reversed>
+                <li class="ep" id="ep-30" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/rGsIMzhsrAA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 30 · <time datetime="2026-12-14">Dec 14, 2026</time> · 1 hr 30 min</p>
+                        <h3>Behind the Trigger</h3>
+                        <p class="ep-guest">With Billy Barton</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>From shooting in the woods as a kid to national-level competitor. Billy covers 32 matches in his first six months, chasing Grand Master, and the training gear he builds.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/2DgKqGktBjUhntgt3zbY9t" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 30 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=rGsIMzhsrAA" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 30 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-29" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/Rqk__0uKqNA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 29 · <time datetime="2026-12-02">Dec 2, 2026</time> · 1 hr 9 min</p>
+                        <h3>Kenna Runs Guns</h3>
+                        <p class="ep-guest">With Kenna Runs Guns</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>A United Team shooter on personality, community and carving out her own path in the sport.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/5dQkqrEGkhTQgfs1xhstg0" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 29 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=Rqk__0uKqNA" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 29 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-28" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/O526vysD0Rc/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 28 · <time datetime="2026-11-27">Nov 27, 2026</time> · 1 hr 5 min</p>
+                        <h3>Shooting on Both Sides of the Lens</h3>
+                        <p class="ep-guest">With Mr. Shot in Frame</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Where competitive shooting meets photography and content creation.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/0vUjHP9eNFS29ErVlfgNuM" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 28 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=O526vysD0Rc" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 28 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-27" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><span>27</span></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 27 · <time datetime="2026-11-20">Nov 20, 2026</time> · 57 min</p>
+                        <h3>Certified Fudd, Uncertified Genius</h3>
+                        <p class="ep-guest">With FuddShotMoose</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>From national Taekwondo titles to USPSA. Moose talks gear, honest self-coaching and her push for a top-five Nationals finish.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/75G7ButQmKUQ2RtFKWvrR1" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 27 on Spotify">Spotify</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-26" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/C7wgATxmWIU/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 26 · <time datetime="2026-10-26">Oct 26, 2026</time> · 55 min</p>
+                        <h3>Going Grey</h3>
+                        <p class="ep-guest">With Todd and Dale of Jacob Grey Firearms</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>The people behind Jacob Grey on 2011s, the Stage Master and growing a gun brand.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/25yfnvVEfYosJFrhfwKDjQ" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 26 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=C7wgATxmWIU" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 26 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-25" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/U3BfHEQqJ6A/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 25 · <time datetime="2026-10-18">Oct 18, 2026</time> · 1 hr 22 min</p>
+                        <h3>McNutt Around &amp; Find Out</h3>
+                        <p class="ep-guest">With Maxwell McNutt</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Fresh off a Carolina Classic win, Max explains the discipline and mindset that got him there.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/2m5GYkMJAKz5SSjLVI1KMJ" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 25 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=U3BfHEQqJ6A" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 25 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-24" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/nGA05LsZmqA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 24 · <time datetime="2026-10-12">Oct 12, 2026</time> · 1 hr 21 min</p>
+                        <h3>Brennah Gaston Returns</h3>
+                        <p class="ep-guest">With Brennah Gaston</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Round two: range lessons, blocking out the noise and a sport that humbles everyone.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/4yxfHux55axIGQdNvGFrAl" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 24 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=nGA05LsZmqA" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 24 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-23" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/2JaHVjiQbZg/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 23 · <time datetime="2026-10-12">Oct 12, 2026</time> · 1 hr 34 min</p>
+                        <h3>The Modern Samurai Has Entered the Dojo</h3>
+                        <p class="ep-guest">With Scott Jedlinski</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Shooting philosophy, training and what it really takes to improve, with no shortage of strong opinions.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/3al92gj7X7Fi5hxbry1TNS" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 23 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=2JaHVjiQbZg" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 23 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-22" data-guest="no">
+                    <div class="ep-art" aria-hidden="true"><span>22</span></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 22 · <time datetime="2026-09-28">Sep 28, 2026</time> · 43 min</p>
+                        <h3>From New York to the Natty</h3>
+                        
+                    </div>
+                    <div class="ep-body">
+                        <p>Marcus and Sami debrief Factory Gun Nationals: pacing, exits, pressure and what three days of stages teaches you.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/7EgMeqHV5mszgENwY66wkh" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 22 on Spotify">Spotify</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-21" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/eQ7BVfOiy2s/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 21 · <time datetime="2026-08-26">Aug 26, 2026</time> · 1 hr 30 min</p>
+                        <h3>Mr. Worldwide, But With a PCC</h3>
+                        <p class="ep-guest">With Chris Spence</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Shooting a DaVinci, competing around the world and becoming everyone&#x27;s unofficial shooting uncle.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/5RT3SUFrAk3JlaHKUULdFo" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 21 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=eQ7BVfOiy2s" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 21 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-20" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/iJca6fCJISU/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 20 · <time datetime="2026-08-17">Aug 17, 2026</time> · 2 hr 9 min</p>
+                        <h3>The Man, The Myth, The Area 6 Director</h3>
+                        <p class="ep-guest">With Billy Herrington</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>What goes into building a great match and herding shooters for a weekend.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/0951EMTLraRToYzoVGHfHx" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 20 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=iJca6fCJISU" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 20 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-19" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><span>19</span></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 19 · <time datetime="2026-08-04">Aug 4, 2026</time> · 1 hr 16 min</p>
+                        <h3>I Will Rule You!</h3>
+                        <p class="ep-guest">With Luke Elwood</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>The range officer&#x27;s side of the sport: rules, working matches, avoiding burnout and officiating abroad.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/4RMcqb1W8DV3yd3T4iRAEB" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 19 on Spotify">Spotify</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-18" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><span>18</span></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 18 · <time datetime="2026-07-29">Jul 29, 2026</time> · 1 hr 32 min</p>
+                        <h3>Let the Sights Decide</h3>
+                        <p class="ep-guest">With Tim Herron</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Why vision is the foundation of speed, plus stage planning and cutting unnecessary movement.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/0aRvZHnERMXD3gAXE7Z0Bq" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 18 on Spotify">Spotify</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-17" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><span>17</span></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 17 · <time datetime="2026-07-26">Jul 26, 2026</time> · 1 hr 50 min</p>
+                        <h3>West New York, Born and Raised</h3>
+                        <p class="ep-guest">With Jake Scheuch and Erie Whipple</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Two Western New York Grand Masters on video review, hard practice stages and the mental game.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/0z1hQ8sw1kS2CrjAS2PowF" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 17 on Spotify">Spotify</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-16" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/e0xAFPUCUjE/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 16 · <time datetime="2026-07-22">Jul 22, 2026</time> · 1 hr</p>
+                        <h3>Locked In</h3>
+                        <p class="ep-guest">With Angel Sanchez</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>New Hampshire State and Area 7 recaps, fixing PCC reliability and finishing near the top consistently.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/4qfBDKbxsBQ8K5Dzqzvzmb" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 16 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=e0xAFPUCUjE" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 16 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-15" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/7a9oURoJ5sQ/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 15 · <time datetime="2026-07-11">Jul 11, 2026</time> · 1 hr 29 min</p>
+                        <h3>Out of Sight</h3>
+                        <p class="ep-guest">With Ashton Hammond</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Staying focused on shooting and growing when the internet gets loud.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/7DUR3yLuZA9aI8ArHcgOxC" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 15 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=7a9oURoJ5sQ" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 15 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-14" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/U5a_ZnVQ1nA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 14 · <time datetime="2026-07-08">Jul 8, 2026</time> · 1 hr 26 min</p>
+                        <h3>Shooting the Fast Lane</h3>
+                        <p class="ep-guest">With Mason Lane</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>USPSA versus IPSC, deliberate practice and knowing your own performance threshold.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/688Qqo2uxoW4DUvlOMOhry" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 14 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=U5a_ZnVQ1nA" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 14 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-13" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/NrgA69ywwKA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 13 · <time datetime="2026-06-30">Jun 30, 2026</time> · 1 hr 34 min</p>
+                        <h3>Growing Hit Factors</h3>
+                        <p class="ep-guest">With Jay Beal</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Pushing past your comfort zone, learning from mistakes and balancing training with life.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/3prMe6jT5mNTwf9bU64vAc" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 13 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=NrgA69ywwKA" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 13 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-12" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/wpjSWygoGjY/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 12 · <time datetime="2026-06-24">Jun 24, 2026</time> · 1 hr 32 min</p>
+                        <h3>Florida Pan-demonium</h3>
+                        <p class="ep-guest">With Mike Pan</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>A Limited Optics Grand Master and business owner on competition, growth and life off the range.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/4e5u0cpaQHYxerba387H0d" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 12 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=wpjSWygoGjY" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 12 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-11" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/kCuJPiYQJW4/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 11 · <time datetime="2026-06-15">Jun 15, 2026</time> · 1 hr 9 min</p>
+                        <h3>More Than a Shooter</h3>
+                        <p class="ep-guest">With Brennah Gaston</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Balancing top-level competition with content creation and building a personal brand.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/2AspzolKzH112eLjbABfmH" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 11 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=kCuJPiYQJW4" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 11 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-10" data-guest="no">
+                    <div class="ep-art" aria-hidden="true"><span>10</span></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 10 · <time datetime="2026-06-11">Jun 11, 2026</time> · 40 min</p>
+                        <h3>Wait… This Is Actually Episode 10</h3>
+                        
+                    </div>
+                    <div class="ep-body">
+                        <p>An episode got lost, then found, and nobody knows what timeline we&#x27;re in.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/0xApEtd0QzlKflsu3vUjff" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 10 on Spotify">Spotify</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-9" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><span>9</span></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 9 · <time datetime="2026-06-11">Jun 11, 2026</time> · 1 hr 5 min</p>
+                        <h3>The Lost Episode</h3>
+                        <p class="ep-guest">With Angel Sanchez</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Preparation, performance and the mindset behind competing at a high level.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/2lcDOZXVvOm9GgdA1aeKNW" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 9 on Spotify">Spotify</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-8" data-guest="no">
+                    <div class="ep-art" aria-hidden="true"><span>8</span></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 8 · <time datetime="2026-05-30">May 30, 2026</time> · 27 min</p>
+                        <h3>Grand Master</h3>
+                        
+                    </div>
+                    <div class="ep-body">
+                        <p>Small technical details, efficient stage movement and using local matches as diagnostics.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/3qjv0TWamzt9ZqwBlu0Dg8" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 8 on Spotify">Spotify</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-7" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/HsY1paFK57A/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 7 · <time datetime="2026-04-30">Apr 30, 2026</time> · 1 hr 18 min</p>
+                        <h3>With Special Guest Matt Gay</h3>
+                        <p class="ep-guest">With Matt Gay</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Competition shooting, mindset and continuous improvement.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/23wK1CCYg7ZIx56UJDFRzw" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 7 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=HsY1paFK57A" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 7 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-6" data-guest="no">
+                    <div class="ep-art" aria-hidden="true"><span>6</span></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 6 · <time datetime="2026-04-22">Apr 22, 2026</time> · 1 hr</p>
+                        <h3>Pistol Caliber Carbine</h3>
+                        
+                    </div>
+                    <div class="ep-body">
+                        <p>Match-week routines, stage nerves, belt setup and PCC versus pistol.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/2w87r2XGIYQ7kdNHmJd99P" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 6 on Spotify">Spotify</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-5" data-guest="no">
+                    <div class="ep-art" aria-hidden="true"><span>5</span></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 5 · <time datetime="2026-04-13">Apr 13, 2026</time> · 1 hr 1 min</p>
+                        <h3>The Journey</h3>
+                        
+                    </div>
+                    <div class="ep-body">
+                        <p>How Sami went from B class to nearly Grand Master in under two years.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/48phA5zy7JQvgShk10N0st" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 5 on Spotify">Spotify</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-4" data-guest="yes">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/EXwnix4hfB8/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 4 · <time datetime="2026-04-06">Apr 6, 2026</time> · 1 hr 7 min</p>
+                        <h3>The Mental Game</h3>
+                        <p class="ep-guest">With Rob Epifania</p>
+                    </div>
+                    <div class="ep-body">
+                        <p>Process over outcome, recovering from mistakes and giving yourself permission to try.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/5CvWWFXJ1BZmXJaGBwYW5w" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 4 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=EXwnix4hfB8" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 4 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-3" data-guest="no">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/w81fqxAYbME/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 3 · <time datetime="2026-03-30">Mar 30, 2026</time> · 47 min</p>
+                        <h3>Trial by Dry Fire</h3>
+                        
+                    </div>
+                    <div class="ep-body">
+                        <p>Dry-fire routines, VR stage practice and tracking progress when you can&#x27;t get to the range.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/1fnrHHVUuosMcu0b1wnoy8" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 3 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=w81fqxAYbME" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 3 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-2" data-guest="no">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/XqIDOatUguY/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 2 · <time datetime="2026-03-24">Mar 24, 2026</time> · 42 min</p>
+                        <h3>Stage Plans and Gun Handling</h3>
+                        
+                    </div>
+                    <div class="ep-body">
+                        <p>Entries, exits, keeping the gun up and saying your stage plan out loud.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/0C4W7sRnYHWvZrvnGI9Mwk" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 2 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=XqIDOatUguY" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 2 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                <li class="ep" id="ep-1" data-guest="no">
+                    <div class="ep-art" aria-hidden="true"><img src="https://i.ytimg.com/vi/nzMKCnD0ivU/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="ep-head">
+                        <p class="ep-meta">Ep 1 · <time datetime="2026-03-24">Mar 24, 2026</time> · 28 min</p>
+                        <h3>About Us</h3>
+                        
+                    </div>
+                    <div class="ep-body">
+                        <p>Meet the hosts, and what to know before your first match.</p>
+                        <p class="ep-links"><a href="https://open.spotify.com/episode/4UO4o4OMmxXtyTWVQh1o8w" target="_blank" rel="noopener noreferrer" aria-label="Listen to episode 1 on Spotify">Spotify</a><a href="https://www.youtube.com/watch?v=nzMKCnD0ivU" target="_blank" rel="noopener noreferrer" aria-label="Watch episode 1 on YouTube">YouTube</a></p>
+                    </div>
+                </li>
+                </ol>
+                <p class="none" id="none" role="status" hidden>No episodes match that search.</p>
+                <button type="button" class="btn" id="more" hidden>Show all 30 episodes</button>
+            </div>
+        </section>
+
+        <!-- HOSTS -->
+        <section id="hosts">
+            <div class="wrap">
+                <h2>Your hosts</h2>
+                <div class="hosts">
+                    <div>
+                        <h3>Marcus Armed</h3>
+                        <p>NRA Certified Firearms Trainer and Class A USPSA shooter. Marcus runs Marcus Armed, a firearms training business in Buffalo and Erie County, NY.</p>
+                        <p><a href="index.html">Train with Marcus</a></p>
+                    </div>
+                    <div>
+                        <h3>Sami “Habibi” Saleh</h3>
+                        <p>USPSA Grand Master in Carry Optics, Chief Range Officer and founder of Habibi Tactical in Westchester County, NY.</p>
+                        <p><a href="https://www.habibitactical.com/" target="_blank" rel="noopener noreferrer">Visit Habibi Tactical</a></p>
+                    </div>
+                </div>
+                <p class="aside">Marcus and Sami were also guests on <a href="https://open.spotify.com/show/2PwtKeiQ1YsKpPQDHCGZdu" target="_blank" rel="noopener noreferrer">The Brown Duke Gun Show</a>, episode 94, on first major matches and hit factor training.</p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <h2>Be a guest or sponsor the show</h2>
+                <p>Got a story from the range, or a brand competitive shooters should know? Send an email. Recent episodes are sponsored by POV Nutrition.</p>
+                <div class="btns">
+                    <a class="btn solid" href="mailto:marcusarms@marcusarmed.com?subject=The%20Perfect%20Double%20podcast">Email the show</a>
+                    <a class="btn" href="media-kit.html">See the media kit</a>
+                </div>
+                <p class="follow"><a href="https://open.spotify.com/show/2IBm0AjYpt9NbBjao68r7N" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/@ThePerfectDouble" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.instagram.com/the_perfect_double_" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>&copy; 2026 The Perfect Double · <a href="index.html">marcusarmed.com</a></footer>
+
+    <script>
+        // Click-to-play: YouTube only loads when someone presses play
+        document.querySelectorAll('.player').forEach(function (a) {
+            a.addEventListener('click', function (ev) {
+                if (ev.metaKey || ev.ctrlKey) return;
+                ev.preventDefault();
+                var box = document.createElement('div'), f = document.createElement('iframe');
+                box.className = a.className;
+                f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1&playsinline=1&rel=0';
+                f.title = a.getAttribute('aria-label').replace(/^Play /, '');
+                f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+                f.allowFullscreen = true;
+                f.referrerPolicy = 'strict-origin-when-cross-origin';
+                box.appendChild(f); a.replaceWith(box); f.focus();
+            });
+        });
+
+        // Episode search, filter and "show all"
+        (function () {
+            var eps = [].slice.call(document.querySelectorAll('.ep')), q = document.getElementById('q'),
+                more = document.getElementById('more'), none = document.getElementById('none'),
+                btns = [].slice.call(document.querySelectorAll('.seg button')), filter = 'all', open = false, FIRST = 8;
+            function draw() {
+                var t = q.value.trim().toLowerCase(), plain = !t && filter === 'all', shown = 0;
+                eps.forEach(function (el, i) {
+                    var ok = (filter === 'all' || el.dataset.guest === filter) && (!t || el.textContent.toLowerCase().indexOf(t) > -1);
+                    if (plain && !open && i >= FIRST) ok = false;
+                    el.hidden = !ok; if (ok) shown++;
+                });
+                none.hidden = shown > 0; more.hidden = !plain || open;
+            }
+            function jump() {
+                var el = /^#ep-\d+$/.test(location.hash) && document.querySelector(location.hash);
+                if (!el) return;
+                open = true; q.value = ''; setFilter('all'); el.scrollIntoView();
+            }
+            function setFilter(f) { filter = f; btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.f === f); }); draw(); }
+            q.addEventListener('input', draw);
+            btns.forEach(function (b) { b.addEventListener('click', function () { setFilter(b.dataset.f); }); });
+            more.addEventListener('click', function () { open = true; draw(); });
+            document.addEventListener('click', function (ev) {
+                var a = ev.target.closest('a[href^="#ep-"]');
+                if (a && a.getAttribute('href') === location.hash) { ev.preventDefault(); jump(); }
+            });
+            window.addEventListener('hashchange', jump);
+            draw(); jump();
+        })();
+    </script>
+</body>
+</html>
