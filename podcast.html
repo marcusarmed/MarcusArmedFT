@@ -90,24 +90,29 @@
         @media (min-width: 820px) { .hero .wrap { grid-template-columns: 1fr 1fr; gap: 2rem; padding-bottom: 1rem; } .hero img { max-width: 520px; } }
 
         /* ── VIDEO ── */
-        .player { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--black); border-radius: 6px; }
-        .player img, .player iframe { width: 100%; height: 100%; object-fit: cover; border: 0; display: block; }
-        .player.tall { aspect-ratio: 9 / 16; }
+        .player, .reel { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--black); border-radius: 6px; }
+        .player img, .player iframe, .reel img { width: 100%; height: 100%; object-fit: cover; border: 0; display: block; }
+        .player.tall, .reel.tall { aspect-ratio: 9 / 16; }
         .play { position: absolute; right: 12px; bottom: 12px; width: 52px; height: 52px; border-radius: 50%; background: var(--gold); box-shadow: 0 4px 18px rgba(0,0,0,.55); transition: background .15s; }
         .play::after { content: ''; position: absolute; left: 20px; top: 15px; border-left: 17px solid var(--black); border-top: 11px solid transparent; border-bottom: 11px solid transparent; }
-        .player:hover .play { background: var(--gold-2); }
+        .tall .play { right: auto; bottom: auto; left: 50%; top: 50%; margin: -26px 0 0 -26px; }
+        .player:hover .play, .reel:hover .play { background: var(--gold-2); }
 
         .latest { display: grid; gap: 1.5rem; align-items: center; }
         @media (min-width: 820px) { .latest { grid-template-columns: 1.45fr 1fr; gap: 2.25rem; } }
         .latest h3 { font-size: 1.7rem; }
         .latest .with { color: var(--gold); font-weight: 600; margin: 0.2rem 0 0.8rem; }
 
-        .clips { display: grid; grid-template-columns: repeat(2, minmax(0, 270px)); gap: 1rem; }
+        .clips { display: grid; grid-auto-flow: column; grid-auto-columns: min(56vw, 220px); gap: 1.1rem; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 1rem; margin-right: -1.25rem; padding-right: 1.25rem; scrollbar-color: var(--gold) var(--panel); }
+        .clips li { scroll-snap-align: start; }
+        .clips:focus-visible { outline: 3px solid var(--gold-2); outline-offset: 4px; }
+        .more-clips { margin-top: 0.5rem; }
+        .more-clips a { display: inline-block; font-weight: 600; padding: 0.5rem 0; }
         .clips h3, .top h3 { margin-top: 0.75rem; }
         .clips p, .top p { color: var(--muted); }
         .sub { font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 1.35rem; margin: 2.5rem 0 1rem; }
         .top { display: grid; gap: 1.5rem; }
-        @media (min-width: 700px) { .top { grid-template-columns: repeat(3, 1fr); gap: 1.25rem; } .clips { gap: 1.5rem; } }
+        @media (min-width: 700px) { .top { grid-template-columns: repeat(3, 1fr); gap: 1.25rem; } }
 
         /* ── GUESTS ── */
         .guests { display: grid; column-gap: 2.5rem; }
@@ -195,14 +200,21 @@
             </div>
         </section>
 
-        <!-- CLIPS: to add one, copy a <div> below and swap the YouTube ID in all three places -->
+        <!-- CLIPS: Instagram Reels open on Instagram, YouTube Shorts play on the page.
+             To add a Reel, copy an <li>, swap the Reel link, and save its cover as brand/clip-(reel id).jpg -->
         <section id="clips">
             <div class="wrap">
                 <h2>Clips</h2>
-                <div class="clips">
-                    <div><a class="player tall" data-yt="acTG6ied1rs" href="https://www.youtube.com/shorts/acTG6ied1rs" target="_blank" rel="noopener noreferrer" aria-label="Play clip: the mental game with Rob Epifania"><img src="https://i.ytimg.com/vi/acTG6ied1rs/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a><h3>The mental game</h3><p>Rob Epifania, from <a href="#ep-4">Ep&nbsp;4</a></p></div>
-                    <div><a class="player tall" data-yt="IKAKaXUG4kM" href="https://www.youtube.com/shorts/IKAKaXUG4kM" target="_blank" rel="noopener noreferrer" aria-label="Play clip: an instructor&#x27;s responsibility"><img src="https://i.ytimg.com/vi/IKAKaXUG4kM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a><h3>An instructor’s responsibility</h3><p>Exploring every technique</p></div>
-                </div>
+                <ul class="clips" tabindex="0" aria-label="Clips, scroll sideways for more">
+                    <li><a class="reel tall" href="https://www.instagram.com/reel/DaSp5mPOs28/" target="_blank" rel="noopener noreferrer" aria-label="Watch on Instagram: do classifiers measure skill, with Jay Beal"><img src="brand/clip-DaSp5mPOs28.jpg" alt="" loading="lazy" width="339" height="601"><span class="play" aria-hidden="true"></span></a><h3>Do classifiers really measure skill?</h3><p>Jay Beal, <a href="#ep-13">Ep&nbsp;13</a></p></li>
+                    <li><a class="reel tall" href="https://www.instagram.com/reel/DeO6ALZPkYH/" target="_blank" rel="noopener noreferrer" aria-label="Watch on Instagram: why you should compete, with Scott Jedlinski"><img src="brand/clip-DeO6ALZPkYH.jpg" alt="" loading="lazy" width="339" height="601"><span class="play" aria-hidden="true"></span></a><h3>Compete to find your weak spots</h3><p>Scott Jedlinski, <a href="#ep-23">Ep&nbsp;23</a></p></li>
+                    <li><a class="reel tall" href="https://www.instagram.com/reel/DcdonyIOwcI/" target="_blank" rel="noopener noreferrer" aria-label="Watch on Instagram: Carry Optics versus Limited Optics, with Billy Herrington"><img src="brand/clip-DcdonyIOwcI.jpg" alt="" loading="lazy" width="339" height="601"><span class="play" aria-hidden="true"></span></a><h3>Carry Optics vs. Limited Optics</h3><p>Billy Herrington, <a href="#ep-20">Ep&nbsp;20</a></p></li>
+                    <li><a class="reel tall" href="https://www.instagram.com/reel/DezDq3tRZLh/" target="_blank" rel="noopener noreferrer" aria-label="Watch on Instagram: one match and you are hooked, with Maxwell McNutt"><img src="brand/clip-DezDq3tRZLh.jpg" alt="" loading="lazy" width="339" height="601"><span class="play" aria-hidden="true"></span></a><h3>One match and you’re hooked</h3><p>Maxwell McNutt, <a href="#ep-25">Ep&nbsp;25</a></p></li>
+                    <li><a class="reel tall" href="https://www.instagram.com/reel/Df-gqKFvvnM/" target="_blank" rel="noopener noreferrer" aria-label="Watch on Instagram: the gun bunny dilemma"><img src="brand/clip-Df-gqKFvvnM.jpg" alt="" loading="lazy" width="339" height="601"><span class="play" aria-hidden="true"></span></a><h3>The gun bunny dilemma</h3><p>Influencers, clicks and where to draw the line</p></li>
+                    <li><a class="player tall" data-yt="acTG6ied1rs" href="https://www.youtube.com/shorts/acTG6ied1rs" target="_blank" rel="noopener noreferrer" aria-label="Play clip: the mental game with Rob Epifania"><img src="https://i.ytimg.com/vi/acTG6ied1rs/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a><h3>The mental game</h3><p>Rob Epifania, <a href="#ep-4">Ep&nbsp;4</a></p></li>
+                    <li><a class="player tall" data-yt="IKAKaXUG4kM" href="https://www.youtube.com/shorts/IKAKaXUG4kM" target="_blank" rel="noopener noreferrer" aria-label="Play clip: an instructor&#x27;s responsibility"><img src="https://i.ytimg.com/vi/IKAKaXUG4kM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a><h3>An instructor’s responsibility</h3><p>Exploring every technique</p></li>
+                </ul>
+                <p class="more-clips"><a href="https://www.instagram.com/the_perfect_double_" target="_blank" rel="noopener noreferrer">More clips on Instagram</a></p>
                 <p class="sub">Most-watched conversations</p>
                 <div class="top">
                 <div><a class="player " data-yt="U5a_ZnVQ1nA" href="https://www.youtube.com/watch?v=U5a_ZnVQ1nA" target="_blank" rel="noopener noreferrer" aria-label="Play episode 14, Shooting the Fast Lane"><img src="https://i.ytimg.com/vi/U5a_ZnVQ1nA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a><h3>Mason Lane</h3><p>Ep 14 · Shooting the Fast Lane</p></div>
