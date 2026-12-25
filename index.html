@@ -413,7 +413,7 @@
         #gsWrap { scroll-margin-top: 90px; }
         @media (prefers-reduced-motion: reduce) { .hero-ready { animation: none; } }
 
-        /* ── MATCH TICKER (local PractiScore matches, full list on matches.html) ── */
+        /* ── MATCH TICKER (matches Marcus is registered for, full list on matches.html) ── */
         .match-ticker {
             background: var(--charcoal-3);
             border-bottom: 1px solid rgba(249,157,34,0.25);
@@ -472,12 +472,7 @@
             border-radius: 3px;
             padding: 0.1rem 0.4rem;
         }
-        .match-ticker-item.open .match-ticker-tag { background: var(--orange); }
-        .match-ticker-item.upcoming .match-ticker-tag {
-            background: transparent;
-            color: rgba(232,221,201,0.7);
-            box-shadow: inset 0 0 0 1px rgba(232,221,201,0.35);
-        }
+        .match-ticker-item.registered .match-ticker-tag { background: var(--orange); }
         .match-ticker-club { color: rgba(232,221,201,0.6); }
         .match-ticker-date,
         .match-ticker-cd {
@@ -1010,79 +1005,6 @@
         .contact-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
         .contact-btn:active { transform: translateY(0); }
 
-        /* ── CALENDARS ── */
-        .calendars-section {
-            background: var(--cream-2);
-            padding: 4rem 1.5rem;
-        }
-        @media (min-width: 769px) { .calendars-section { padding: 5rem 2rem; } }
-
-        .calendars-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        @media (min-width: 900px) {
-            .calendars-grid { grid-template-columns: 1fr 1fr; }
-        }
-
-        .cal-block {}
-
-        .cal-header {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            margin-bottom: 0.5rem;
-        }
-        .cal-dot {
-            width: 10px; height: 10px;
-            border-radius: 50%;
-            flex-shrink: 0;
-        }
-        .cal-dot--orange { background: var(--orange); }
-        .cal-dot--red    { background: var(--red); }
-
-        .cal-block h3 {
-            font-family: 'Oswald', sans-serif;
-            font-size: 1.25rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            color: var(--charcoal);
-        }
-
-        .cal-block p {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-            margin-bottom: 1rem;
-            padding-left: 1.35rem;
-        }
-
-        .cal-frame {
-            border-radius: 6px;
-            overflow: hidden;
-            border: 2px solid rgba(41,44,51,0.1);
-            background: white;
-            position: relative;
-            width: 100%;
-            padding-bottom: 75%;
-            height: 0;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.07);
-            transition: border-color 0.2s;
-        }
-        .cal-frame:hover { border-color: var(--orange); }
-        @media (min-width: 640px) { .cal-frame { padding-bottom: 60%; } }
-        @media (min-width: 769px) { .cal-frame { padding-bottom: 0; height: 420px; } }
-
-        .cal-frame iframe {
-            position: absolute;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            border: none;
-        }
-
         /* ── ARMORY CTA ── */
         .armory-section {
             background: var(--charcoal-3);
@@ -1347,13 +1269,13 @@
 </head>
 <body>
 
-    <!-- MATCH TICKER: local PractiScore matches, full list on matches.html -->
-    <div class="match-ticker" id="matchTicker" role="region" aria-label="Local PractiScore matches">
-        <a class="match-ticker-label" href="matches.html">Local Matches</a>
+    <!-- MATCH TICKER: matches Marcus is registered for (my-matches.json), full list on matches.html -->
+    <div class="match-ticker" id="matchTicker" role="region" aria-label="Matches Marcus is registered for">
+        <a class="match-ticker-label" href="matches.html">My Matches</a>
         <div class="match-ticker-view">
             <div class="match-ticker-track idle"><span class="match-ticker-empty">Loading matches</span></div>
         </div>
-        <a class="match-ticker-all" href="matches.html">Full Tracker →</a>
+        <a class="match-ticker-all" href="matches.html">All My Matches →</a>
     </div>
 
     <!-- MENU OVERLAY -->
@@ -1412,8 +1334,8 @@
             <a href="#section-contact" class="menu-link menu-nav-link">
                 <span class="menu-link-icon">📅</span> Book Training
             </a>
-            <a href="#section-calendars" class="menu-link menu-nav-link">
-                <span class="menu-link-icon">📆</span> Match Calendars
+            <a href="matches.html" class="menu-link menu-nav-link">
+                <span class="menu-link-icon">📆</span> My Matches
             </a>
         </nav>
     </div>
@@ -1952,38 +1874,6 @@
                     <a href="sms:+17163528622" class="contact-btn contact-btn--secondary">
                         💬 Send a Text
                     </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- CALENDARS -->
-        <section id="section-calendars" class="calendars-section">
-            <div class="section-inner">
-                <div class="section-eyebrow reveal">Competitive Shooting</div>
-                <h2 class="section-title reveal reveal-delay-1">Match <span>Calendars</span></h2>
-
-                <div class="calendars-grid">
-                    <div class="cal-block reveal">
-                        <div class="cal-header">
-                            <div class="cal-dot cal-dot--orange"></div>
-                            <h3>Match Registration</h3>
-                        </div>
-                        <p>Upcoming matches &amp; registration deadlines</p>
-                        <div class="cal-frame">
-                            <iframe src="https://calendar.google.com/calendar/embed?height=500&wkst=1&ctz=America%2FNew_York&showPrint=0&title=Match%20Registration&mode=AGENDA&src=ZjQ5ZTVkYmI1OTAzM2Q0MDI1MTU1MzEzYjEzZjkxZjU5ZDI0NjEyZTRmM2Q4NDZiYTUzYjk5MWNiYTRkYTljMkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%237cb342" frameborder="0" scrolling="no"></iframe>
-                        </div>
-                    </div>
-
-                    <div class="cal-block reveal reveal-delay-1">
-                        <div class="cal-header">
-                            <div class="cal-dot cal-dot--red"></div>
-                            <h3>WNY Monthly Matches</h3>
-                        </div>
-                        <p>Western New York competitive shooting schedule</p>
-                        <div class="cal-frame">
-                            <iframe src="https://calendar.google.com/calendar/embed?height=500&wkst=1&ctz=America%2FNew_York&showPrint=0&title=WNY%20Monthly%20Matches&mode=AGENDA&src=Y19hYzhiZmU4MjBiNmMzMWFjNjlmNTI0ZWRmNDY0Y2Y4NmE2Y2UwMjVhYzk4YmEyNzY2MzVlNDcwNmViYjRlZDQ0QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23ef6c00" frameborder="0" scrolling="no"></iframe>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
