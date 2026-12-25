@@ -1,4 +1,57 @@
 {
   "updated": "2026-12-25",
-  "matches": []
+  "matches": [
+    {
+      "name": "GoShoot USPSA",
+      "date": "2026-12-27",
+      "endDate": "2026-12-29",
+      "club": "GoShoot",
+      "division": "Carry Optics",
+      "url": "https://practiscore.com/clubs/goshoot-1",
+      "linkLabel": "Club page"
+    },
+    {
+      "name": "GCL Wednesday Practice Match (Indoors)",
+      "date": "2026-12-30",
+      "club": "GCL",
+      "division": "Carry Optics & Limited Optics",
+      "url": "https://practiscore.com/clubs/genesee-conservation-league",
+      "linkLabel": "Club page",
+      "pending": true
+    },
+    {
+      "name": "GCL Ernie Schmidt Memorial Prize Match (Indoors)",
+      "date": "2027-01-02",
+      "club": "GCL",
+      "division": "Carry Optics",
+      "url": "https://practiscore.com/clubs/genesee-conservation-league",
+      "linkLabel": "Club page"
+    },
+    {
+      "name": "WNY Pistol Mini Match",
+      "date": "2027-01-21",
+      "club": "WNYPPL",
+      "division": "Carry Optics",
+      "url": "https://practiscore.com/clubs/wnyppl-1",
+      "linkLabel": "Club page"
+    },
+    {
+      "name": "WNY Pistol Monthly Match",
+      "date": "2027-01-31",
+      "club": "WNYPPL",
+      "division": "Limited Optics",
+      "url": "https://practiscore.com/clubs/wnyppl-1",
+      "linkLabel": "Club page"
+    },
+    {
+      "name": "Caribbean Open 2027",
+      "date": "2027-02-06",
+      "endDate": "2027-02-07",
+      "club": "RL Shooting Club",
+      "city": "Puerto Rico",
+      "division": "Production Optics",
+      "url": "https://www.caribbeanopen.com",
+      "linkLabel": "Match site"
+    }
+  ]
 }

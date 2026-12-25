@@ -26,5 +26,5 @@ matches I'm registered for. Both read `my-matches.json`. To add a match, add an 
 ```
 
 Only `name` and `date` (YYYY-MM-DD) are required. For a match over more than one day, add
-`"endDate": "2027-03-14"`. `club`, `city`, `state`, `url`, `squad` and `division` are optional.
+`"endDate": "2027-03-14"`. `club`, `city`, `state`, `url`, `squad` and `division` are optional. `linkLabel` sets the link's words (default "Match page"), and `"pending": true` shows the match as pending confirmation.
 A match drops off the list by itself after its last day, so old entries can stay or be deleted.

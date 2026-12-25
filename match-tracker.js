@@ -53,6 +53,8 @@
         squad: m.squad || '',
         division: m.division || '',
         link: safeUrl(m.url),
+        linkLabel: m.linkLabel || 'Match page',
+        pending: m.pending === true,
         start: start,
         end: end,
         multiDay: end.getTime() - start.getTime() > 86400000
@@ -88,8 +90,8 @@
   function tickerSegment(items, now, copy) {
     var html = items.map(function (it, i) {
       var where = it.club || it.place;
-      return '<span class="match-ticker-item registered">' +
-        '<span class="match-ticker-tag">Registered</span>' +
+      return '<span class="match-ticker-item ' + (it.pending ? 'pending' : 'registered') + '">' +
+        '<span class="match-ticker-tag">' + (it.pending ? 'Pending' : 'Registered') + '</span>' +
         (where ? '<span class="match-ticker-club">' + esc(where) + '</span>' : '') +
         '<span>' + esc(it.name) + '</span>' +
         '<span class="match-ticker-date">' + esc(dateText(it)) + '</span>' +

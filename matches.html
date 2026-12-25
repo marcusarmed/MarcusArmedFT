@@ -195,6 +195,9 @@
             color: var(--charcoal);
         }
 
+        .pill.pending { background: var(--charcoal); color: var(--cream); }
+        .match.pending .rail { background: var(--charcoal); }
+
         .count {
             font-family: 'Barlow Condensed', sans-serif;
             font-weight: 600;
@@ -282,7 +285,7 @@
             if (it.place) facts += '<div><dt>Location</dt><dd>' + M.esc(it.place) + '</dd></div>';
             if (it.division) facts += '<div><dt>Division</dt><dd>' + M.esc(it.division) + '</dd></div>';
             if (it.squad) facts += '<div><dt>Squad</dt><dd>' + M.esc(it.squad) + '</dd></div>';
-            return '<li class="match">' +
+            return '<li class="match' + (it.pending ? ' pending' : '') + '">' +
                 '<span class="rail" aria-hidden="true"></span>' +
                 '<div>' +
                     (it.club ? '<p class="club">' + M.esc(it.club) + '</p>' : '') +
@@ -290,9 +293,9 @@
                     '<dl class="facts">' + facts + '</dl>' +
                 '</div>' +
                 '<div class="side">' +
-                    '<span class="pill">Registered</span>' +
+                    (it.pending ? '<span class="pill pending">Pending confirmation</span>' : '<span class="pill">Registered</span>') +
                     '<span class="count" data-cd="' + idx + '">' + M.esc(M.countdownText(it, now)) + '</span>' +
-                    (it.link ? '<a href="' + M.esc(it.link) + '">Match page ↗</a>' : '') +
+                    (it.link ? '<a href="' + M.esc(it.link) + '">' + M.esc(it.linkLabel) + ' ↗</a>' : '') +
                 '</div>' +
             '</li>';
         }
