@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#f99d22">
     <meta name="description" content="Media kit for Marcus Armed: NRA Certified Firearms Trainer, Class A USPSA shooter, and host of The Perfect Double podcast. Buffalo / Erie County, NY.">
+    <link rel="icon" href="/brand/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <title>Media Kit | Marcus Armed</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
@@ -59,7 +62,7 @@
             text-decoration: none;
             white-space: nowrap;
         }
-        .topbar-back span { color: var(--orange); }
+        .brand-logo { height: 30px; width: auto; display: block; }
         .topbar-actions { display: flex; gap: 0.5rem; }
 
         /* ── BUTTONS ── */
@@ -92,7 +95,7 @@
             text-align: center;
             color: var(--white);
         }
-        .hero-banner { width: 100%; max-width: 620px; margin: 0 auto 1.5rem; }
+        .hero-banner { width: 100%; max-width: 620px; height: auto; margin: 0 auto 2rem; }
         .hero h1 {
             font-family: 'Oswald', sans-serif;
             font-weight: 700;
@@ -234,7 +237,7 @@
         /* ── ABOUT ── */
         .bio { display: grid; gap: 1.25rem; align-items: center; }
         @media (min-width: 700px) { .bio { grid-template-columns: 240px 1fr; } }
-        .bio-logo { width: 100%; max-width: 240px; margin: 0 auto; border-radius: 6px; }
+        .bio-logo { width: 100%; height: auto; max-width: 240px; margin: 0 auto; border-radius: 6px; }
 
         /* ── PARTNERS ── */
         .partners { list-style: none; }
@@ -283,7 +286,7 @@
 
     <!-- TOP BAR -->
     <div class="topbar">
-        <a href="index.html" class="topbar-back">Marcus <span>Armed</span></a>
+        <a href="index.html" class="topbar-back"><picture><source media="(max-width: 560px)" srcset="brand/mark.svg" width="232" height="242"><img src="brand/logo-nav.svg" alt="Marcus Armed" width="1229" height="242" class="brand-logo"></picture></a>
         <div class="topbar-actions">
             <button type="button" class="btn btn-ghost" onclick="window.print()">Save as PDF</button>
             <a href="mailto:marcusarms@marcusarmed.com?subject=Brand%20inquiry" class="btn btn-solid">Email</a>
@@ -292,7 +295,7 @@
 
     <!-- HERO -->
     <header class="hero">
-        <img class="hero-banner" src="banner.png" alt="Marcus Armed, Professional Firearms Training">
+        <img class="hero-banner" src="brand/logo-dark.svg" width="1229" height="242" alt="Marcus Armed. Train, Compete, Refine.">
         <h1>Media <span>Kit</span></h1>
         <div class="hero-tags">
             <span>NRA Certified Firearms Trainer</span>
@@ -321,7 +324,7 @@
         <!-- ABOUT -->
         <section class="block">
             <div class="block-inner bio">
-                <img class="bio-logo" src="logo.png" alt="Marcus Armed logo">
+                <img class="bio-logo" src="brand/icon-512.png" width="512" height="512" alt="Marcus Armed logo">
                 <div>
                     <p class="eyebrow">About</p>
                     <h2 class="title">Marcus <span>Armed</span></h2>
