@@ -271,6 +271,27 @@
             transform: scale(1.08);
         }
 
+        .nav-btn-tpd {
+            padding: 0;
+            overflow: hidden;
+            background: #000;
+            flex-shrink: 0;
+        }
+        .nav-btn-tpd img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            border-radius: 50%;
+        }
+
+        /* Tighter header spacing on small phones so the podcast button fits */
+        @media (max-width: 380px) {
+            .util-nav { padding: 0 0.75rem; }
+            .util-nav-left { gap: 0.5rem !important; }
+            .util-nav-actions { gap: 0.35rem; }
+        }
+
         .nav-btn-link {
             height: 40px;
             padding: 0 1rem;
@@ -1345,11 +1366,12 @@
 
     <!-- STICKY UTILITY NAV -->
     <nav class="util-nav">
-        <div style="display:flex;align-items:center;gap:0.75rem;">
+        <div class="util-nav-left" style="display:flex;align-items:center;gap:0.75rem;">
             <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">
                 <span></span><span></span><span></span>
             </button>
             <a href="#" class="util-nav-logo"><picture><source media="(max-width: 560px)" srcset="brand/mark.svg" width="232" height="242"><img src="brand/logo-nav.svg" alt="Marcus Armed" width="1229" height="242" class="brand-logo"></picture></a>
+            <a href="podcast.html" class="nav-btn nav-btn-tpd" title="The Perfect Double Podcast" aria-label="The Perfect Double Podcast"><img src="brand/tpd-button.jpg" alt="" width="120" height="120"></a>
         </div>
         <div class="util-nav-actions">
             <a href="sms:+17163528622"  class="nav-btn" title="Text Me">💬</a>
