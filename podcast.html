@@ -80,6 +80,14 @@
         h2 { font-family: 'Oswald', sans-serif; font-weight: 600; font-size: clamp(1.75rem, 5vw, 2.4rem); line-height: 1.1; margin-bottom: 1.4rem; text-wrap: balance; }
         h3 { font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 1.2rem; line-height: 1.25; }
 
+        /* ── SPONSOR ── */
+        .sponsor { background: var(--black); border-bottom: 1px solid var(--line); }
+        .sponsor a { display: flex; align-items: center; justify-content: center; gap: 0.9rem; padding: 0.85rem 1.25rem; text-decoration: none; }
+        .sponsor span { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 0.95rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+        .sponsor img { height: 34px; width: auto; display: block; }
+        .sponsor a:hover span { color: var(--gold); }
+        @media (max-width: 420px) { .sponsor a { gap: 0.65rem; } .sponsor span { font-size: 0.8rem; letter-spacing: 0.1em; } .sponsor img { height: 26px; } }
+
         /* ── HERO ── */
         .hero { background: var(--black); border-bottom: 1px solid var(--line); }
         .hero .wrap { display: grid; align-items: center; padding-bottom: 2.5rem; }
@@ -166,6 +174,13 @@
         <a href="index.html"><picture><source media="(max-width: 560px)" srcset="brand/mark.svg" width="232" height="242"><img src="brand/logo-nav.svg" alt="Marcus Armed home" width="1229" height="242" class="brand-logo"></picture></a>
         <nav aria-label="Podcast"><a href="#clips">Clips</a><a href="#guests">Guests</a><a href="#episodes">Episodes</a></nav>
     </div>
+
+    <aside class="sponsor" aria-label="Sponsor">
+        <a href="https://pov-nutrition.com/" target="_blank" rel="sponsored noopener noreferrer">
+            <span>Sponsored by</span>
+            <img src="https://cdn.shopify.com/s/files/1/0782/8271/9476/files/Asset_1.png?v=1763049389" alt="POV Nutrition" width="1463" height="486">
+        </a>
+    </aside>
 
     <header class="hero">
         <div class="wrap">
